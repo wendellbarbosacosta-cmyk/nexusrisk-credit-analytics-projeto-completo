@@ -1,0 +1,1201 @@
+id_cliente,canal_aquisicao,produto,score_credito,renda_mensal,limite_concedido,saldo_devedor,dias_atraso,taxa_juros_mensal,meses_relacionamento,dti,faixa_score,faixa_renda,status_cobranca,flag_d90,rating_bacen,aliquota_pcld,pcld_reais
+CLI-000001,Parcerias & Afiliados,Cartão de Crédito,517,3600.02,3860.93,3553.97,115,0.079,7,1.072,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1776.98
+CLI-000002,Trafego Pago,Cartão de Crédito,526,3359.52,2941.99,2074.06,0,0.079,8,0.876,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.74
+CLI-000003,Member-get-Member,Empréstimo Pessoal,695,8718.16,5840.48,2293.82,0,0.045,33,0.67,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.47
+CLI-000004,Parcerias & Afiliados,Empréstimo Pessoal,637,4441.49,4078.18,2123.18,45,0.045,11,0.918,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,212.32
+CLI-000005,Organico,Cartão de Crédito,602,7499.06,4513.32,3593.41,0,0.045,37,0.602,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.97
+CLI-000006,Member-get-Member,Cartão de Crédito,383,3180.72,1278.28,845.28,45,0.079,4,0.402,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,84.53
+CLI-000007,Parcerias & Afiliados,Cartão de Crédito,582,4865.54,5784.42,4023.57,0,0.079,25,1.189,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,40.24
+CLI-000008,Parcerias & Afiliados,Cartão de Crédito,722,4696.38,5924.33,4300.15,45,0.045,19,1.261,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,430.02
+CLI-000009,Organico,Cartão de Crédito,763,3079.31,3078.19,1819.38,0,0.029,45,1.0,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000010,Trafego Pago,Cartão de Crédito,492,7769.3,4354.78,3647.36,0,0.079,25,0.561,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,36.47
+CLI-000011,Trafego Pago,Empréstimo Pessoal,760,4667.41,2899.16,2336.22,0,0.029,44,0.621,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000012,Member-get-Member,Empréstimo Pessoal,728,6314.14,4318.19,3454.59,0,0.045,12,0.684,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.27
+CLI-000013,Parcerias & Afiliados,Cartão de Crédito,734,3806.17,4982.86,3989.5,0,0.045,23,1.309,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,19.95
+CLI-000014,Parcerias & Afiliados,Cartão de Crédito,690,4447.58,5818.9,5300.58,20,0.045,39,1.308,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,159.02
+CLI-000015,Trafego Pago,Cartão de Crédito,438,2945.54,1603.32,1162.56,0,0.079,8,0.544,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,11.63
+CLI-000016,Organico,Cartão de Crédito,578,7327.86,3545.64,3401.17,0,0.079,44,0.484,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,34.01
+CLI-000017,Trafego Pago,Cartão de Crédito,677,5230.35,4831.94,2054.02,0,0.045,37,0.924,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.27
+CLI-000018,Organico,Cartão de Crédito,678,5342.8,3277.86,2452.28,0,0.045,32,0.614,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.26
+CLI-000019,Parcerias & Afiliados,Empréstimo Pessoal,673,7974.29,5758.47,4616.36,0,0.045,12,0.722,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,23.08
+CLI-000020,Parcerias & Afiliados,Cartão de Crédito,752,7510.69,8038.77,5230.42,240,0.029,39,1.07,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,5230.42
+CLI-000021,Parcerias & Afiliados,Cartão de Crédito,469,5713.66,4342.43,2308.31,0,0.079,40,0.76,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,23.08
+CLI-000022,Trafego Pago,Cartão de Crédito,776,3303.83,2589.99,1803.99,0,0.029,14,0.784,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000023,Member-get-Member,Empréstimo Pessoal,697,3775.72,1638.25,949.84,0,0.045,28,0.434,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.75
+CLI-000024,Member-get-Member,Cartão de Crédito,827,3783.69,2370.98,2187.82,0,0.029,3,0.627,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000025,Parcerias & Afiliados,Cartão de Crédito,721,6250.21,4488.98,2580.17,0,0.045,19,0.718,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.9
+CLI-000026,Organico,Empréstimo Pessoal,745,5136.8,3435.56,1582.75,0,0.045,8,0.669,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.91
+CLI-000027,Trafego Pago,Cartão de Crédito,699,3134.94,2871.41,2047.67,0,0.045,27,0.916,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.24
+CLI-000028,Organico,Cartão de Crédito,690,4412.03,2983.14,1788.32,0,0.045,26,0.676,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.94
+CLI-000029,Organico,Cheque Especial,695,3048.1,1568.24,643.63,0,0.045,26,0.514,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.22
+CLI-000030,Parcerias & Afiliados,Cartão de Crédito,630,4470.07,4201.15,2965.38,115,0.045,32,0.94,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1482.69
+CLI-000031,Parcerias & Afiliados,Cartão de Crédito,635,2786.86,2517.48,1734.15,0,0.045,44,0.903,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.67
+CLI-000032,Member-get-Member,Cartão de Crédito,716,5777.24,3268.23,1500.49,0,0.045,10,0.566,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.5
+CLI-000033,Trafego Pago,Cartão de Crédito,799,5667.25,4021.3,2921.52,0,0.029,11,0.71,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000034,Trafego Pago,Empréstimo Pessoal,694,10248.19,9395.47,6646.7,0,0.045,11,0.917,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,33.23
+CLI-000035,Trafego Pago,Cartão de Crédito,770,6677.04,6314.42,5287.54,0,0.029,44,0.946,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000036,Organico,Cartão de Crédito,650,3987.31,2617.85,1512.57,0,0.045,5,0.657,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.56
+CLI-000037,Organico,Cartão de Crédito,752,6554.79,4847.05,2456.09,0,0.029,2,0.739,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000038,Trafego Pago,Cartão de Crédito,905,3644.5,2921.75,2773.53,0,0.029,8,0.802,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000039,Organico,Cartão de Crédito,713,3538.23,1515.09,1065.97,0,0.045,37,0.428,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.33
+CLI-000040,Parcerias & Afiliados,Cartão de Crédito,743,5437.89,3752.01,1377.36,180,0.045,28,0.69,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,964.15
+CLI-000041,Trafego Pago,Empréstimo Pessoal,828,2979.56,2671.5,2316.32,0,0.029,44,0.897,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000042,Parcerias & Afiliados,Cartão de Crédito,538,4265.65,4393.93,2082.54,115,0.079,10,1.03,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1041.27
+CLI-000043,Parcerias & Afiliados,Cartão de Crédito,682,3405.8,3904.45,3300.05,75,0.045,19,1.146,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,990.02
+CLI-000044,Trafego Pago,Cartão de Crédito,634,4736.77,2704.71,2148.22,0,0.045,27,0.571,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.74
+CLI-000045,Parcerias & Afiliados,Cartão de Crédito,606,3162.88,4197.22,4030.81,0,0.045,4,1.327,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,20.15
+CLI-000046,Parcerias & Afiliados,Cartão de Crédito,790,5739.37,7611.79,7294.49,0,0.029,44,1.326,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000047,Trafego Pago,Cartão de Crédito,624,4572.81,3517.06,1839.0,0,0.045,38,0.769,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.2
+CLI-000048,Trafego Pago,Cartão de Crédito,768,8359.47,8189.61,6820.83,0,0.029,7,0.98,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000049,Parcerias & Afiliados,Empréstimo Pessoal,478,4187.02,3462.55,1903.08,45,0.079,40,0.827,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,190.31
+CLI-000050,Organico,Cheque Especial,690,3678.24,2236.91,1669.62,0,0.045,22,0.608,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.35
+CLI-000051,Organico,Cartão de Crédito,771,4529.96,5065.13,3680.22,0,0.029,16,1.118,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000052,Organico,Cartão de Crédito,773,3355.71,3623.25,1392.64,0,0.029,45,1.08,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000053,Parcerias & Afiliados,Cartão de Crédito,725,5539.56,6674.23,2357.77,115,0.045,25,1.205,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1178.88
+CLI-000054,Parcerias & Afiliados,Cartão de Crédito,788,6093.34,5928.29,2290.64,180,0.029,11,0.973,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,1603.45
+CLI-000055,Parcerias & Afiliados,Cartão de Crédito,807,13609.35,16471.31,7092.6,0,0.029,39,1.21,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000056,Parcerias & Afiliados,Empréstimo Pessoal,543,3475.0,3907.01,2001.64,0,0.079,34,1.124,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.02
+CLI-000057,Trafego Pago,Empréstimo Pessoal,680,4272.7,2540.28,2340.57,0,0.045,10,0.595,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.7
+CLI-000058,Trafego Pago,Empréstimo Pessoal,595,3659.35,2140.53,1448.58,0,0.079,32,0.585,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.49
+CLI-000059,Organico,Cartão de Crédito,920,5649.82,5956.57,5075.25,0,0.029,30,1.054,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000060,Organico,Cheque Especial,697,5419.78,3083.38,2707.63,0,0.045,13,0.569,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.54
+CLI-000061,Parcerias & Afiliados,Cartão de Crédito,504,4154.72,4197.87,3412.93,115,0.079,21,1.01,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1706.46
+CLI-000062,Trafego Pago,Cartão de Crédito,725,7230.49,7239.98,4319.17,0,0.045,40,1.001,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,21.6
+CLI-000063,Trafego Pago,Cartão de Crédito,653,3755.66,3272.25,2926.15,0,0.045,9,0.871,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.63
+CLI-000064,Parcerias & Afiliados,Cheque Especial,728,6947.61,6450.42,5273.16,0,0.045,34,0.928,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,26.37
+CLI-000065,Parcerias & Afiliados,Cartão de Crédito,786,5973.51,5616.68,4595.49,0,0.029,40,0.94,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000066,Trafego Pago,Empréstimo Pessoal,518,4256.3,3587.01,3292.85,0,0.079,45,0.843,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,32.93
+CLI-000067,Trafego Pago,Cartão de Crédito,802,4511.86,4169.61,3031.97,0,0.029,16,0.924,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000068,Trafego Pago,Cheque Especial,475,12511.36,10275.4,7018.12,0,0.079,13,0.821,Baixo (<550),Acima de R$ 10.000,Em Dia (D0),0,B,0.01,70.18
+CLI-000069,Organico,Cartão de Crédito,670,3576.97,1888.88,1720.4,0,0.045,44,0.528,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.6
+CLI-000070,Trafego Pago,Cartão de Crédito,739,5359.23,4858.8,3091.71,0,0.045,22,0.907,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.46
+CLI-000071,Organico,Cheque Especial,713,3755.64,2241.53,1930.61,0,0.045,27,0.597,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.65
+CLI-000072,Trafego Pago,Cartão de Crédito,560,9359.26,8993.61,3452.86,45,0.079,25,0.961,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,345.29
+CLI-000073,Member-get-Member,Cartão de Crédito,721,6657.45,2475.86,868.56,0,0.045,25,0.372,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,4.34
+CLI-000074,Organico,Cartão de Crédito,895,4290.19,4479.8,3058.92,0,0.029,30,1.044,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000075,Organico,Cartão de Crédito,703,5709.3,3024.88,1198.99,0,0.045,20,0.53,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.99
+CLI-000076,Trafego Pago,Cartão de Crédito,454,4569.86,2578.38,2488.71,0,0.079,19,0.564,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,24.89
+CLI-000077,Trafego Pago,Cartão de Crédito,697,3986.14,3513.7,1241.97,0,0.045,19,0.881,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.21
+CLI-000078,Parcerias & Afiliados,Cartão de Crédito,814,6558.27,7486.26,6007.23,0,0.029,31,1.141,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000079,Trafego Pago,Empréstimo Pessoal,802,5697.72,4557.63,2294.0,0,0.029,39,0.8,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000080,Parcerias & Afiliados,Cartão de Crédito,686,5071.43,6049.59,5804.93,0,0.045,27,1.193,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,29.02
+CLI-000081,Parcerias & Afiliados,Cartão de Crédito,696,4653.02,4023.3,2375.24,0,0.045,32,0.865,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.88
+CLI-000082,Trafego Pago,Cartão de Crédito,628,5348.49,3374.9,1239.22,0,0.045,20,0.631,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.2
+CLI-000083,Parcerias & Afiliados,Cartão de Crédito,648,5001.8,4492.81,1648.72,0,0.045,37,0.898,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.24
+CLI-000084,Organico,Cartão de Crédito,659,4726.93,2332.82,1629.77,0,0.045,19,0.494,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.15
+CLI-000085,Organico,Cheque Especial,745,3957.78,2349.25,2282.6,0,0.045,20,0.594,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.41
+CLI-000086,Organico,Cheque Especial,626,9132.15,5898.75,5705.61,115,0.045,3,0.646,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,2852.8
+CLI-000087,Parcerias & Afiliados,Cartão de Crédito,676,3362.82,3848.45,2164.68,0,0.045,13,1.144,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.82
+CLI-000088,Trafego Pago,Cartão de Crédito,708,5541.39,3415.4,2234.02,0,0.045,35,0.616,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.17
+CLI-000089,Organico,Cartão de Crédito,540,3849.55,1288.53,532.53,0,0.079,5,0.335,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.33
+CLI-000090,Trafego Pago,Cartão de Crédito,649,9468.44,5758.39,3909.78,0,0.045,11,0.608,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.55
+CLI-000091,Organico,Cartão de Crédito,729,3636.13,2146.6,1562.32,0,0.045,37,0.59,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.81
+CLI-000092,Parcerias & Afiliados,Empréstimo Pessoal,713,3771.93,3130.83,1590.99,0,0.045,42,0.83,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.95
+CLI-000093,Trafego Pago,Cartão de Crédito,461,2901.15,2323.32,1709.11,0,0.079,20,0.801,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.09
+CLI-000094,Trafego Pago,Cartão de Crédito,644,5171.39,4864.78,4460.06,0,0.045,20,0.941,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,22.3
+CLI-000095,Trafego Pago,Cartão de Crédito,600,2900.83,2544.73,892.19,0,0.045,24,0.877,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.46
+CLI-000096,Parcerias & Afiliados,Cartão de Crédito,788,4261.15,3679.16,1818.34,45,0.029,37,0.863,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,181.83
+CLI-000097,Trafego Pago,Cartão de Crédito,867,3080.01,2155.25,1039.37,0,0.029,23,0.7,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000098,Organico,Cartão de Crédito,539,4749.88,1924.05,823.59,0,0.079,9,0.405,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.24
+CLI-000099,Organico,Empréstimo Pessoal,773,4196.49,3868.88,1758.96,0,0.029,21,0.922,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000100,Member-get-Member,Cartão de Crédito,692,3044.97,1168.47,869.72,0,0.045,12,0.384,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.35
+CLI-000101,Member-get-Member,Cartão de Crédito,766,7330.85,8174.08,3389.77,0,0.029,33,1.115,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000102,Parcerias & Afiliados,Cartão de Crédito,739,3299.62,3319.05,2705.94,0,0.045,7,1.006,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,13.53
+CLI-000103,Organico,Empréstimo Pessoal,737,6463.28,3332.96,3029.07,0,0.045,29,0.516,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.15
+CLI-000104,Member-get-Member,Cartão de Crédito,565,3439.73,1442.81,1347.22,0,0.079,7,0.419,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.47
+CLI-000105,Parcerias & Afiliados,Empréstimo Pessoal,439,8290.5,7591.62,5814.5,20,0.079,46,0.916,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,174.44
+CLI-000106,Parcerias & Afiliados,Cheque Especial,459,5649.39,5007.22,2375.22,0,0.079,31,0.886,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,23.75
+CLI-000107,Trafego Pago,Cartão de Crédito,657,3354.77,2238.09,903.6,0,0.045,7,0.667,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.52
+CLI-000108,Organico,Empréstimo Pessoal,796,3790.11,3534.68,1753.82,0,0.029,46,0.933,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000109,Organico,Cartão de Crédito,708,5929.04,3034.46,2901.04,0,0.045,27,0.512,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.51
+CLI-000110,Member-get-Member,Cheque Especial,679,4277.88,2828.62,2704.95,0,0.045,29,0.661,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,13.52
+CLI-000111,Trafego Pago,Cartão de Crédito,621,4268.35,4350.33,2569.34,0,0.045,3,1.019,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.85
+CLI-000112,Organico,Cheque Especial,409,7023.8,2098.51,1165.19,0,0.079,9,0.299,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,11.65
+CLI-000113,Trafego Pago,Cartão de Crédito,435,3062.3,1768.65,1187.31,45,0.079,38,0.578,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,118.73
+CLI-000114,Trafego Pago,Cartão de Crédito,652,4764.46,4465.74,2383.65,0,0.045,22,0.937,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.92
+CLI-000115,Organico,Cartão de Crédito,581,6491.92,4532.67,4383.94,0,0.079,29,0.698,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,43.84
+CLI-000116,Member-get-Member,Empréstimo Pessoal,841,6754.32,7489.47,3665.12,0,0.029,47,1.109,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000117,Parcerias & Afiliados,Cartão de Crédito,723,4537.93,3089.24,1799.67,0,0.045,21,0.681,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.0
+CLI-000118,Parcerias & Afiliados,Cartão de Crédito,526,3858.01,3210.21,1991.95,0,0.079,18,0.832,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,19.92
+CLI-000119,Trafego Pago,Empréstimo Pessoal,749,3018.06,1653.16,708.86,0,0.045,38,0.548,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.54
+CLI-000120,Trafego Pago,Empréstimo Pessoal,864,3827.47,3658.71,2162.95,45,0.029,4,0.956,Excelente (>=850),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,216.3
+CLI-000121,Trafego Pago,Cartão de Crédito,662,5206.4,4322.55,3845.95,0,0.045,22,0.83,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.23
+CLI-000122,Parcerias & Afiliados,Cartão de Crédito,419,3810.76,3836.0,1681.81,45,0.079,41,1.007,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,168.18
+CLI-000123,Organico,Cartão de Crédito,489,4328.87,1648.61,1183.59,0,0.079,11,0.381,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,11.84
+CLI-000124,Trafego Pago,Empréstimo Pessoal,497,6522.01,4288.46,2599.58,0,0.079,15,0.658,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,26.0
+CLI-000125,Organico,Cartão de Crédito,497,2793.99,1096.37,501.52,0,0.079,23,0.392,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.02
+CLI-000126,Trafego Pago,Empréstimo Pessoal,778,4562.83,2468.95,883.32,20,0.029,4,0.541,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,26.5
+CLI-000127,Trafego Pago,Cartão de Crédito,774,5241.98,4529.89,2365.54,0,0.029,4,0.864,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000128,Organico,Cartão de Crédito,761,3926.26,4051.85,1575.98,240,0.029,12,1.032,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,1575.98
+CLI-000129,Organico,Cartão de Crédito,413,7583.1,3108.25,1825.67,0,0.079,43,0.41,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,18.26
+CLI-000130,Trafego Pago,Cartão de Crédito,815,6950.91,4861.2,4182.73,0,0.029,11,0.699,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000131,Organico,Empréstimo Pessoal,842,5601.69,6086.94,4890.26,0,0.029,35,1.087,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000132,Member-get-Member,Cartão de Crédito,732,9827.05,5900.56,5586.96,0,0.045,21,0.6,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,27.93
+CLI-000133,Trafego Pago,Cartão de Crédito,776,3247.15,1923.47,1190.67,0,0.029,36,0.592,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000134,Trafego Pago,Cheque Especial,663,4625.82,2902.47,2310.12,0,0.045,16,0.627,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.55
+CLI-000135,Trafego Pago,Cheque Especial,348,4516.36,3881.73,2985.69,0,0.079,42,0.859,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,29.86
+CLI-000136,Organico,Empréstimo Pessoal,481,3005.12,949.34,462.08,20,0.079,18,0.316,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,13.86
+CLI-000137,Member-get-Member,Cartão de Crédito,737,5359.6,2099.9,1136.59,240,0.045,38,0.392,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,1136.59
+CLI-000138,Trafego Pago,Cartão de Crédito,755,3509.44,2127.98,1455.1,0,0.029,40,0.606,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000139,Parcerias & Afiliados,Empréstimo Pessoal,771,6285.67,4872.25,4150.64,0,0.029,21,0.775,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000140,Organico,Cartão de Crédito,793,7316.25,6433.07,4123.22,0,0.029,32,0.879,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000141,Trafego Pago,Cartão de Crédito,753,5345.13,4510.63,2225.89,0,0.029,6,0.844,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000142,Trafego Pago,Empréstimo Pessoal,746,2940.95,1816.36,1772.56,0,0.045,24,0.618,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.86
+CLI-000143,Member-get-Member,Cartão de Crédito,659,3399.06,2037.31,861.4,0,0.045,18,0.599,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.31
+CLI-000144,Trafego Pago,Cartão de Crédito,689,5789.21,3893.43,3707.36,0,0.045,45,0.673,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.54
+CLI-000145,Trafego Pago,Cheque Especial,389,3988.42,2746.3,2360.99,0,0.079,44,0.689,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.61
+CLI-000146,Organico,Cartão de Crédito,768,2597.42,1890.87,1661.13,0,0.029,37,0.728,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000147,Trafego Pago,Cartão de Crédito,729,7727.51,7242.48,6161.89,0,0.045,45,0.937,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,30.81
+CLI-000148,Trafego Pago,Cartão de Crédito,707,4981.14,5125.11,2465.93,0,0.045,46,1.029,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.33
+CLI-000149,Trafego Pago,Cartão de Crédito,777,3842.31,3010.69,2253.58,0,0.029,37,0.784,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000150,Organico,Cartão de Crédito,765,7064.94,4380.32,3621.44,0,0.029,28,0.62,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000151,Parcerias & Afiliados,Empréstimo Pessoal,749,3926.11,3291.17,2698.04,0,0.045,10,0.838,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,13.49
+CLI-000152,Member-get-Member,Empréstimo Pessoal,492,3271.32,928.15,483.65,0,0.079,39,0.284,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,4.84
+CLI-000153,Organico,Cartão de Crédito,670,5305.38,3421.79,1588.07,0,0.045,10,0.645,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.94
+CLI-000154,Trafego Pago,Cartão de Crédito,476,9129.23,5199.54,2894.67,0,0.079,9,0.57,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,28.95
+CLI-000155,Organico,Empréstimo Pessoal,667,8948.13,6158.7,4017.33,0,0.045,42,0.688,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,20.09
+CLI-000156,Parcerias & Afiliados,Cartão de Crédito,449,4755.6,5023.63,3574.22,0,0.079,6,1.056,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,35.74
+CLI-000157,Trafego Pago,Cartão de Crédito,835,5931.67,4726.43,4146.4,0,0.029,7,0.797,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000158,Parcerias & Afiliados,Cartão de Crédito,733,6439.46,7910.8,6601.5,0,0.045,25,1.228,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,33.01
+CLI-000159,Parcerias & Afiliados,Empréstimo Pessoal,795,3480.67,2378.41,1845.59,115,0.029,28,0.683,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,922.8
+CLI-000160,Parcerias & Afiliados,Cartão de Crédito,778,6193.33,7319.32,3776.76,75,0.029,3,1.182,Alto (700-849),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1133.03
+CLI-000161,Organico,Empréstimo Pessoal,661,3643.24,1423.82,927.9,0,0.045,18,0.391,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.64
+CLI-000162,Member-get-Member,Cartão de Crédito,590,5026.63,3238.52,1817.86,0,0.079,11,0.644,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,18.18
+CLI-000163,Organico,Cartão de Crédito,775,4567.9,4156.15,2069.78,0,0.029,15,0.91,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000164,Organico,Cartão de Crédito,578,5372.13,1995.18,711.19,0,0.079,9,0.371,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,7.11
+CLI-000165,Trafego Pago,Cartão de Crédito,528,4501.02,4332.02,2442.66,0,0.079,32,0.962,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,24.43
+CLI-000166,Trafego Pago,Cartão de Crédito,774,2484.95,1340.23,685.33,0,0.029,23,0.539,Alto (700-849),Até R$ 2.500,Em Dia (D0),0,AA,0.0,0.0
+CLI-000167,Parcerias & Afiliados,Cartão de Crédito,709,5061.67,3831.77,2721.7,0,0.045,46,0.757,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.61
+CLI-000168,Parcerias & Afiliados,Cartão de Crédito,496,5483.67,6556.02,2551.93,75,0.079,1,1.196,Baixo (<550),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,765.58
+CLI-000169,Trafego Pago,Cartão de Crédito,785,5772.03,4439.02,2310.19,0,0.029,37,0.769,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000170,Member-get-Member,Cartão de Crédito,624,4377.42,2882.47,1090.16,0,0.045,43,0.658,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.45
+CLI-000171,Trafego Pago,Cartão de Crédito,588,8825.39,7577.48,5714.13,0,0.079,23,0.859,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,57.14
+CLI-000172,Trafego Pago,Cheque Especial,737,5380.28,4585.9,3246.63,115,0.045,33,0.852,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1623.32
+CLI-000173,Organico,Cartão de Crédito,757,5684.77,4370.91,2459.13,0,0.029,21,0.769,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000174,Member-get-Member,Empréstimo Pessoal,527,6612.25,1836.56,813.27,240,0.079,28,0.278,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,813.27
+CLI-000175,Organico,Cheque Especial,794,5623.86,6562.47,6257.25,0,0.029,43,1.167,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000176,Organico,Cartão de Crédito,703,3576.59,1382.99,993.22,0,0.045,25,0.387,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.97
+CLI-000177,Trafego Pago,Empréstimo Pessoal,790,2754.7,2211.28,1720.03,0,0.029,28,0.803,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000178,Member-get-Member,Empréstimo Pessoal,652,3922.92,1747.26,1196.44,0,0.045,47,0.445,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.98
+CLI-000179,Member-get-Member,Cartão de Crédito,737,6372.69,2819.59,2419.54,0,0.045,24,0.442,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.1
+CLI-000180,Parcerias & Afiliados,Cartão de Crédito,439,3552.29,3766.85,3445.61,0,0.079,9,1.06,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,34.46
+CLI-000181,Member-get-Member,Cartão de Crédito,758,6526.56,6981.92,4127.07,0,0.029,33,1.07,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000182,Member-get-Member,Cartão de Crédito,614,4770.05,2967.03,2328.28,0,0.045,33,0.622,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.64
+CLI-000183,Trafego Pago,Cartão de Crédito,730,7878.77,7730.03,3825.04,0,0.045,12,0.981,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.13
+CLI-000184,Trafego Pago,Cheque Especial,805,4546.69,3086.17,2347.55,0,0.029,35,0.679,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000185,Parcerias & Afiliados,Cheque Especial,663,5512.74,5373.4,3231.93,0,0.045,3,0.975,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.16
+CLI-000186,Parcerias & Afiliados,Cartão de Crédito,474,5122.25,3438.09,1218.02,0,0.079,16,0.671,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,12.18
+CLI-000187,Trafego Pago,Empréstimo Pessoal,822,8863.19,8128.43,7738.12,20,0.029,41,0.917,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,232.14
+CLI-000188,Organico,Cartão de Crédito,790,3141.02,2433.96,2183.55,0,0.029,30,0.775,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000189,Parcerias & Afiliados,Cheque Especial,815,4354.15,4521.32,2410.89,180,0.029,29,1.038,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1687.62
+CLI-000190,Organico,Cartão de Crédito,421,5806.23,1663.36,1627.74,0,0.079,30,0.286,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,16.28
+CLI-000191,Member-get-Member,Cheque Especial,635,8563.58,5453.2,2998.12,0,0.045,8,0.637,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.99
+CLI-000192,Organico,Empréstimo Pessoal,400,4401.73,1959.79,1252.45,115,0.079,46,0.445,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,626.22
+CLI-000193,Organico,Cartão de Crédito,840,4637.7,5180.7,4591.62,0,0.029,15,1.117,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000194,Parcerias & Afiliados,Cartão de Crédito,632,6100.67,4243.31,2299.43,0,0.045,37,0.696,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.5
+CLI-000195,Organico,Empréstimo Pessoal,777,6749.3,8001.38,5071.6,0,0.029,47,1.186,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000196,Organico,Cartão de Crédito,727,4263.44,1861.94,1432.43,0,0.045,12,0.437,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.16
+CLI-000197,Trafego Pago,Cartão de Crédito,743,5432.32,3734.46,1614.01,0,0.045,30,0.687,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.07
+CLI-000198,Member-get-Member,Cheque Especial,738,7551.09,3301.85,2034.21,0,0.045,2,0.437,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.17
+CLI-000199,Organico,Cartão de Crédito,694,10166.69,4510.31,2457.8,0,0.045,30,0.444,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,12.29
+CLI-000200,Trafego Pago,Cartão de Crédito,448,5604.73,4568.68,3546.98,115,0.079,21,0.815,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1773.49
+CLI-000201,Parcerias & Afiliados,Cartão de Crédito,549,4426.71,3649.71,1590.04,0,0.079,4,0.824,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.9
+CLI-000202,Member-get-Member,Cartão de Crédito,723,4701.11,2293.3,1138.9,0,0.045,32,0.488,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.69
+CLI-000203,Trafego Pago,Cheque Especial,756,5940.39,5163.35,4121.22,0,0.029,46,0.869,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000204,Organico,Cartão de Crédito,688,4517.22,2902.81,1301.68,0,0.045,4,0.643,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.51
+CLI-000205,Organico,Cartão de Crédito,642,4913.67,2911.15,1792.9,0,0.045,42,0.592,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.96
+CLI-000206,Organico,Cartão de Crédito,457,2808.48,1097.02,876.64,0,0.079,40,0.391,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.77
+CLI-000207,Organico,Cheque Especial,701,7836.28,3147.87,2619.8,0,0.045,26,0.402,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.1
+CLI-000208,Parcerias & Afiliados,Cartão de Crédito,645,3204.74,3870.42,1586.0,0,0.045,43,1.208,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.93
+CLI-000209,Organico,Empréstimo Pessoal,707,4117.89,1494.98,1325.68,0,0.045,15,0.363,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.63
+CLI-000210,Trafego Pago,Empréstimo Pessoal,497,4387.84,2912.21,2347.54,0,0.079,34,0.664,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.48
+CLI-000211,Parcerias & Afiliados,Empréstimo Pessoal,692,10641.01,7480.04,4216.91,0,0.045,33,0.703,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,21.08
+CLI-000212,Trafego Pago,Cheque Especial,456,3502.62,3066.19,2548.6,0,0.079,28,0.875,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,25.49
+CLI-000213,Organico,Empréstimo Pessoal,504,3326.66,1115.27,902.06,0,0.079,40,0.335,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.02
+CLI-000214,Parcerias & Afiliados,Cheque Especial,685,3914.34,4300.34,3133.06,20,0.045,42,1.099,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,93.99
+CLI-000215,Parcerias & Afiliados,Cartão de Crédito,700,9173.41,8217.32,5767.27,0,0.045,37,0.896,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,28.84
+CLI-000216,Parcerias & Afiliados,Empréstimo Pessoal,631,2212.24,2141.6,1740.83,180,0.045,28,0.968,Médio (550-699),Até R$ 2.500,Inadimplente (D90+),1,G,0.7,1218.58
+CLI-000217,Organico,Cartão de Crédito,800,3717.28,3224.69,3158.69,0,0.029,46,0.867,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000218,Organico,Cartão de Crédito,515,14676.77,3759.71,2686.27,20,0.079,27,0.256,Baixo (<550),Acima de R$ 10.000,Alerta (D16-D60),0,C,0.03,80.59
+CLI-000219,Member-get-Member,Empréstimo Pessoal,718,5920.68,2963.77,2547.34,0,0.045,30,0.501,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.74
+CLI-000220,Trafego Pago,Cheque Especial,779,3569.98,3075.75,2518.71,115,0.029,9,0.862,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1259.36
+CLI-000221,Trafego Pago,Empréstimo Pessoal,517,4205.52,3413.53,3035.17,115,0.079,16,0.812,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1517.58
+CLI-000222,Trafego Pago,Cartão de Crédito,434,4178.63,2358.94,2244.18,0,0.079,43,0.565,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,22.44
+CLI-000223,Parcerias & Afiliados,Cartão de Crédito,644,6357.48,7052.08,3326.06,0,0.045,24,1.109,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.63
+CLI-000224,Member-get-Member,Cartão de Crédito,712,9978.66,4571.24,2076.44,0,0.045,25,0.458,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.38
+CLI-000225,Trafego Pago,Cartão de Crédito,771,5618.69,2992.39,2152.73,0,0.029,39,0.533,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000226,Member-get-Member,Cartão de Crédito,785,4177.74,2872.53,1818.47,0,0.029,16,0.688,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000227,Organico,Cartão de Crédito,782,6550.79,5837.07,4141.72,75,0.029,13,0.891,Alto (700-849),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1242.52
+CLI-000228,Trafego Pago,Cartão de Crédito,379,2977.85,2048.64,1747.01,0,0.079,1,0.688,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.47
+CLI-000229,Parcerias & Afiliados,Empréstimo Pessoal,374,2623.62,2956.2,2769.9,0,0.079,11,1.127,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,27.7
+CLI-000230,Organico,Cartão de Crédito,422,2187.35,664.87,407.55,0,0.079,25,0.304,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,4.08
+CLI-000231,Organico,Cheque Especial,657,2902.89,1801.18,1445.08,0,0.045,35,0.62,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.23
+CLI-000232,Trafego Pago,Cartão de Crédito,671,3498.16,2362.66,1119.86,0,0.045,16,0.675,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.6
+CLI-000233,Member-get-Member,Cartão de Crédito,876,3749.65,3616.21,2483.5,45,0.029,21,0.964,Excelente (>=850),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,248.35
+CLI-000234,Trafego Pago,Cartão de Crédito,804,5551.41,5243.8,1907.36,0,0.029,11,0.945,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000235,Member-get-Member,Cartão de Crédito,682,3246.22,1574.24,1050.59,0,0.045,39,0.485,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.25
+CLI-000236,Parcerias & Afiliados,Cheque Especial,790,2504.0,1743.1,1208.95,0,0.029,25,0.696,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000237,Trafego Pago,Cartão de Crédito,369,2601.32,2096.95,1705.51,45,0.079,7,0.806,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,170.55
+CLI-000238,Parcerias & Afiliados,Cartão de Crédito,587,3767.07,4998.7,3794.89,0,0.079,29,1.327,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,37.95
+CLI-000239,Organico,Cheque Especial,426,3201.67,1544.5,889.31,115,0.079,16,0.482,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,444.66
+CLI-000240,Organico,Cheque Especial,671,8553.13,3655.25,1292.53,0,0.045,41,0.427,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.46
+CLI-000241,Parcerias & Afiliados,Cartão de Crédito,772,4057.18,4736.91,2002.56,115,0.029,13,1.168,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1001.28
+CLI-000242,Parcerias & Afiliados,Cartão de Crédito,473,6021.72,5385.78,5186.66,0,0.079,41,0.894,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,51.87
+CLI-000243,Organico,Cartão de Crédito,808,4970.0,3431.1,3194.59,0,0.029,33,0.69,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000244,Trafego Pago,Cartão de Crédito,672,4592.4,4016.54,2228.41,75,0.045,7,0.875,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,668.52
+CLI-000245,Trafego Pago,Cartão de Crédito,949,4255.35,3353.03,1720.36,0,0.029,36,0.788,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000246,Member-get-Member,Cartão de Crédito,447,4003.62,1509.81,943.54,115,0.079,34,0.377,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,471.77
+CLI-000247,Trafego Pago,Cheque Especial,512,3237.06,3105.57,2436.82,20,0.079,22,0.959,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,73.1
+CLI-000248,Trafego Pago,Cartão de Crédito,767,5190.67,3642.22,2093.55,0,0.029,8,0.702,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000249,Trafego Pago,Cartão de Crédito,471,3795.23,3321.68,1303.41,0,0.079,23,0.875,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.03
+CLI-000250,Trafego Pago,Cartão de Crédito,824,3833.05,2749.26,1659.9,0,0.029,29,0.717,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000251,Parcerias & Afiliados,Empréstimo Pessoal,763,7051.27,4889.43,2514.0,0,0.029,7,0.693,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000252,Member-get-Member,Cartão de Crédito,752,5649.74,4632.33,2569.58,0,0.029,17,0.82,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000253,Trafego Pago,Empréstimo Pessoal,469,3502.36,3585.6,1623.07,0,0.079,33,1.024,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.23
+CLI-000254,Organico,Cheque Especial,338,4074.3,1480.6,1132.76,115,0.079,26,0.363,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,566.38
+CLI-000255,Organico,Cartão de Crédito,708,4616.65,1790.71,1220.87,0,0.045,47,0.388,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.1
+CLI-000256,Parcerias & Afiliados,Cartão de Crédito,459,2997.29,3364.17,1751.53,75,0.079,11,1.122,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,525.46
+CLI-000257,Parcerias & Afiliados,Cartão de Crédito,791,5076.31,6627.87,4632.44,0,0.029,37,1.306,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000258,Organico,Cartão de Crédito,466,3283.46,1534.84,1013.62,0,0.079,20,0.467,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.14
+CLI-000259,Organico,Cheque Especial,730,3597.75,1979.43,1685.41,0,0.045,11,0.55,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.43
+CLI-000260,Trafego Pago,Cartão de Crédito,838,3316.06,2396.01,2281.65,0,0.029,45,0.723,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000261,Organico,Empréstimo Pessoal,793,4429.86,4166.3,1801.18,75,0.029,30,0.941,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,540.35
+CLI-000262,Parcerias & Afiliados,Cartão de Crédito,703,5829.27,7039.39,6383.78,115,0.045,26,1.208,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,3191.89
+CLI-000263,Trafego Pago,Cartão de Crédito,750,3909.36,3820.03,3033.19,0,0.029,14,0.977,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000264,Organico,Cartão de Crédito,622,13479.97,8581.29,6747.54,0,0.045,42,0.637,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,33.74
+CLI-000265,Member-get-Member,Empréstimo Pessoal,599,6349.41,3234.5,1894.8,0,0.079,2,0.509,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,18.95
+CLI-000266,Organico,Empréstimo Pessoal,495,7345.66,2013.59,1141.03,20,0.079,6,0.274,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,34.23
+CLI-000267,Trafego Pago,Cartão de Crédito,552,5996.46,4939.98,1746.54,0,0.079,9,0.824,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,17.47
+CLI-000268,Organico,Cartão de Crédito,460,9409.14,2665.85,2582.65,0,0.079,31,0.283,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,25.83
+CLI-000269,Organico,Empréstimo Pessoal,601,3436.12,1275.95,934.12,0,0.045,5,0.371,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.67
+CLI-000270,Organico,Cartão de Crédito,684,2438.94,1279.31,772.02,0,0.045,38,0.525,Médio (550-699),Até R$ 2.500,Em Dia (D0),0,A,0.005,3.86
+CLI-000271,Organico,Cheque Especial,561,3734.85,2163.9,1498.66,0,0.079,10,0.579,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.99
+CLI-000272,Organico,Cartão de Crédito,420,5102.22,2317.77,870.4,0,0.079,32,0.454,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,8.7
+CLI-000273,Organico,Cartão de Crédito,697,4982.52,3109.05,1428.3,0,0.045,38,0.624,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.14
+CLI-000274,Trafego Pago,Cartão de Crédito,739,5316.11,5183.48,3849.86,0,0.045,42,0.975,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.25
+CLI-000275,Parcerias & Afiliados,Cartão de Crédito,468,7334.12,8584.19,5785.61,0,0.079,14,1.17,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,57.86
+CLI-000276,Trafego Pago,Cartão de Crédito,680,5378.03,4809.04,4067.76,0,0.045,4,0.894,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,20.34
+CLI-000277,Trafego Pago,Cartão de Crédito,724,6435.79,3413.04,2611.0,0,0.045,36,0.53,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.06
+CLI-000278,Trafego Pago,Cheque Especial,647,3395.49,2898.74,2112.9,0,0.045,22,0.854,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.56
+CLI-000279,Member-get-Member,Cartão de Crédito,554,3016.95,1183.15,1021.79,0,0.079,45,0.392,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.22
+CLI-000280,Member-get-Member,Cartão de Crédito,534,8577.8,2224.85,874.38,0,0.079,9,0.259,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,8.74
+CLI-000281,Organico,Cartão de Crédito,798,5146.07,3540.83,2780.47,240,0.029,27,0.688,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,2780.47
+CLI-000282,Organico,Cartão de Crédito,803,4123.38,4473.29,3582.31,180,0.029,6,1.085,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,2507.62
+CLI-000283,Organico,Cartão de Crédito,454,3253.01,1389.83,727.37,0,0.079,23,0.427,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.27
+CLI-000284,Organico,Cartão de Crédito,813,4118.46,4775.44,2260.02,0,0.029,1,1.16,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000285,Trafego Pago,Cartão de Crédito,756,3908.42,4060.7,1968.33,45,0.029,36,1.039,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,196.83
+CLI-000286,Trafego Pago,Cartão de Crédito,474,2656.84,2640.83,1253.94,0,0.079,29,0.994,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,12.54
+CLI-000287,Organico,Cheque Especial,681,3008.56,1192.97,811.2,0,0.045,5,0.397,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.06
+CLI-000288,Trafego Pago,Cartão de Crédito,866,4842.79,4775.72,2079.56,0,0.029,24,0.986,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000289,Trafego Pago,Empréstimo Pessoal,796,4141.44,3997.67,3059.62,0,0.029,21,0.965,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000290,Organico,Cartão de Crédito,711,7257.92,4753.07,1978.22,0,0.045,32,0.655,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.89
+CLI-000291,Parcerias & Afiliados,Cartão de Crédito,475,4689.86,3591.83,1317.99,115,0.079,24,0.766,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,659.0
+CLI-000292,Organico,Empréstimo Pessoal,510,4724.29,1292.63,712.44,0,0.079,22,0.274,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.12
+CLI-000293,Member-get-Member,Cartão de Crédito,753,3863.35,4422.25,2082.31,0,0.029,40,1.145,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000294,Organico,Empréstimo Pessoal,479,3986.49,1146.46,1115.34,0,0.079,25,0.288,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,11.15
+CLI-000295,Parcerias & Afiliados,Cartão de Crédito,778,5580.68,5079.16,2747.26,0,0.029,39,0.91,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000296,Member-get-Member,Cartão de Crédito,711,6197.56,3158.24,1547.22,0,0.045,42,0.51,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.74
+CLI-000297,Member-get-Member,Empréstimo Pessoal,815,4868.43,3257.19,1543.79,0,0.029,40,0.669,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000298,Parcerias & Afiliados,Cartão de Crédito,540,6746.57,4579.04,2681.15,115,0.079,45,0.679,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1340.58
+CLI-000299,Parcerias & Afiliados,Cartão de Crédito,657,4636.59,6148.44,4498.72,0,0.045,33,1.326,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,22.49
+CLI-000300,Parcerias & Afiliados,Empréstimo Pessoal,574,6045.38,7544.5,6357.19,115,0.079,27,1.248,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,3178.6
+CLI-000301,Parcerias & Afiliados,Empréstimo Pessoal,493,3509.43,4462.96,2587.1,75,0.079,25,1.272,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,776.13
+CLI-000302,Organico,Cheque Especial,747,2967.51,1334.18,993.11,0,0.045,10,0.45,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.97
+CLI-000303,Trafego Pago,Cartão de Crédito,561,4857.57,3111.53,2034.0,0,0.079,39,0.641,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.34
+CLI-000304,Trafego Pago,Cartão de Crédito,427,5509.8,4124.53,3643.16,0,0.079,33,0.749,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,36.43
+CLI-000305,Member-get-Member,Empréstimo Pessoal,509,5363.08,1909.6,1352.94,0,0.079,42,0.356,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,13.53
+CLI-000306,Trafego Pago,Cartão de Crédito,479,4957.61,2617.32,1394.07,45,0.079,33,0.528,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,139.41
+CLI-000307,Trafego Pago,Empréstimo Pessoal,632,4040.89,3774.63,2994.26,0,0.045,23,0.934,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.97
+CLI-000308,Parcerias & Afiliados,Cartão de Crédito,722,3717.74,4936.35,4278.04,75,0.045,14,1.328,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,1283.41
+CLI-000309,Organico,Cartão de Crédito,499,5285.28,1979.49,1273.26,0,0.079,47,0.375,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,12.73
+CLI-000310,Organico,Empréstimo Pessoal,466,4933.93,1678.14,1631.04,0,0.079,35,0.34,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.31
+CLI-000311,Trafego Pago,Cartão de Crédito,569,3612.17,2641.2,2387.2,0,0.079,42,0.731,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.87
+CLI-000312,Trafego Pago,Cartão de Crédito,657,7129.75,4102.75,1945.04,0,0.045,28,0.575,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.73
+CLI-000313,Organico,Cartão de Crédito,806,3849.31,2899.94,2452.35,0,0.029,24,0.753,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000314,Trafego Pago,Empréstimo Pessoal,779,4110.09,3241.3,2361.61,0,0.029,2,0.789,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000315,Trafego Pago,Empréstimo Pessoal,629,8904.72,6693.86,4598.22,0,0.045,4,0.752,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,22.99
+CLI-000316,Trafego Pago,Cartão de Crédito,666,6471.48,5249.3,3536.88,0,0.045,34,0.811,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.68
+CLI-000317,Trafego Pago,Cartão de Crédito,784,4408.17,4279.27,3798.49,20,0.029,11,0.971,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,113.95
+CLI-000318,Parcerias & Afiliados,Cheque Especial,690,5216.4,4250.25,3123.3,0,0.045,4,0.815,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.62
+CLI-000319,Trafego Pago,Cartão de Crédito,448,4365.86,2355.48,1622.35,0,0.079,37,0.54,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.22
+CLI-000320,Member-get-Member,Cartão de Crédito,509,1930.97,500.0,190.39,0,0.079,30,0.259,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,1.9
+CLI-000321,Member-get-Member,Cartão de Crédito,515,3098.15,860.89,544.45,0,0.079,6,0.278,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.44
+CLI-000322,Trafego Pago,Cartão de Crédito,554,4283.75,3531.97,3256.71,180,0.079,24,0.825,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,2279.7
+CLI-000323,Trafego Pago,Empréstimo Pessoal,715,4237.55,4022.69,3211.69,0,0.045,23,0.949,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.06
+CLI-000324,Trafego Pago,Empréstimo Pessoal,665,5077.41,5029.55,1921.8,0,0.045,1,0.991,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.61
+CLI-000325,Parcerias & Afiliados,Empréstimo Pessoal,811,7575.62,8237.35,7470.58,240,0.029,29,1.087,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,7470.58
+CLI-000326,Parcerias & Afiliados,Cartão de Crédito,574,3932.77,3669.63,3195.52,0,0.079,19,0.933,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,31.96
+CLI-000327,Parcerias & Afiliados,Cartão de Crédito,762,3571.18,2741.78,1903.92,0,0.029,42,0.768,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000328,Trafego Pago,Cartão de Crédito,698,5309.11,3906.15,1422.29,0,0.045,6,0.736,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.11
+CLI-000329,Parcerias & Afiliados,Cartão de Crédito,583,3948.29,3498.41,2464.04,115,0.079,40,0.886,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1232.02
+CLI-000330,Trafego Pago,Cartão de Crédito,761,4638.26,4553.67,1750.39,0,0.029,1,0.982,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000331,Parcerias & Afiliados,Cartão de Crédito,455,3676.5,3634.84,2005.85,0,0.079,36,0.989,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.06
+CLI-000332,Organico,Cartão de Crédito,741,12081.79,5185.12,3869.2,0,0.045,37,0.429,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,19.35
+CLI-000333,Parcerias & Afiliados,Cartão de Crédito,551,2246.73,1925.57,1781.41,0,0.079,20,0.857,Médio (550-699),Até R$ 2.500,Em Dia (D0),0,B,0.01,17.81
+CLI-000334,Member-get-Member,Empréstimo Pessoal,444,3517.67,979.44,563.58,0,0.079,14,0.278,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.64
+CLI-000335,Organico,Cartão de Crédito,866,5139.92,5867.52,5232.74,0,0.029,7,1.142,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000336,Trafego Pago,Cartão de Crédito,688,3659.86,2018.16,1874.0,0,0.045,16,0.551,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.37
+CLI-000337,Organico,Empréstimo Pessoal,743,6747.29,2391.89,868.87,0,0.045,32,0.354,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,4.34
+CLI-000338,Parcerias & Afiliados,Empréstimo Pessoal,704,6422.43,5052.45,2530.47,0,0.045,35,0.787,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.65
+CLI-000339,Organico,Empréstimo Pessoal,686,4618.68,2927.35,2333.72,0,0.045,9,0.634,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.67
+CLI-000340,Member-get-Member,Cartão de Crédito,812,4598.63,4168.49,3446.55,45,0.029,1,0.906,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,344.66
+CLI-000341,Organico,Empréstimo Pessoal,463,3960.44,1577.57,942.16,0,0.079,27,0.398,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.42
+CLI-000342,Member-get-Member,Cartão de Crédito,814,4849.01,3917.27,2991.84,0,0.029,28,0.808,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000343,Parcerias & Afiliados,Cartão de Crédito,591,4332.69,3079.12,2265.19,0,0.079,47,0.711,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,22.65
+CLI-000344,Trafego Pago,Cartão de Crédito,746,4553.13,4436.95,3620.81,0,0.045,36,0.974,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,18.1
+CLI-000345,Parcerias & Afiliados,Cartão de Crédito,530,4749.97,3764.87,3022.27,0,0.079,26,0.793,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,30.22
+CLI-000346,Parcerias & Afiliados,Cartão de Crédito,486,5725.97,3933.65,1589.58,20,0.079,28,0.687,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,47.69
+CLI-000347,Member-get-Member,Cartão de Crédito,776,3455.28,3233.31,1454.01,0,0.029,31,0.936,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000348,Organico,Empréstimo Pessoal,746,3537.6,1341.29,581.61,0,0.045,22,0.379,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,2.91
+CLI-000349,Trafego Pago,Cartão de Crédito,542,2494.47,1435.01,1345.27,115,0.079,32,0.575,Baixo (<550),Até R$ 2.500,Inadimplente (D90+),1,F,0.5,672.64
+CLI-000350,Organico,Cartão de Crédito,764,6710.71,7188.68,6653.35,180,0.029,10,1.071,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,4657.34
+CLI-000351,Trafego Pago,Cartão de Crédito,733,5253.46,4113.96,3506.61,0,0.045,40,0.783,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.53
+CLI-000352,Organico,Cartão de Crédito,725,5748.41,2497.84,1057.92,0,0.045,41,0.435,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.29
+CLI-000353,Trafego Pago,Cartão de Crédito,721,3160.51,2237.73,1592.8,0,0.045,21,0.708,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.96
+CLI-000354,Trafego Pago,Cartão de Crédito,520,9256.32,8403.36,3932.4,115,0.079,22,0.908,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1966.2
+CLI-000355,Trafego Pago,Cartão de Crédito,666,3797.67,2126.07,1237.55,0,0.045,24,0.56,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.19
+CLI-000356,Trafego Pago,Empréstimo Pessoal,702,5024.9,2945.36,1526.48,0,0.045,39,0.586,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.63
+CLI-000357,Parcerias & Afiliados,Cheque Especial,661,6421.59,6902.02,6020.12,0,0.045,9,1.075,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,30.1
+CLI-000358,Parcerias & Afiliados,Cartão de Crédito,695,3469.72,3707.87,1635.19,180,0.045,17,1.069,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1144.63
+CLI-000359,Trafego Pago,Cartão de Crédito,799,4204.79,4354.24,3296.56,0,0.029,29,1.036,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000360,Trafego Pago,Empréstimo Pessoal,620,4839.68,3492.5,3387.21,0,0.045,33,0.722,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.94
+CLI-000361,Member-get-Member,Cheque Especial,718,16146.51,6019.05,4711.98,0,0.045,14,0.373,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,23.56
+CLI-000362,Organico,Cartão de Crédito,692,5247.9,2824.09,1129.4,0,0.045,6,0.538,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.65
+CLI-000363,Organico,Empréstimo Pessoal,476,8401.98,3372.51,3109.27,115,0.079,24,0.401,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1554.64
+CLI-000364,Organico,Cheque Especial,685,7498.06,2990.68,2258.38,0,0.045,31,0.399,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.29
+CLI-000365,Parcerias & Afiliados,Empréstimo Pessoal,510,4924.72,5085.53,3241.9,20,0.079,37,1.033,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,97.26
+CLI-000366,Trafego Pago,Cartão de Crédito,517,3022.61,1900.7,1455.19,115,0.079,1,0.629,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,727.6
+CLI-000367,Parcerias & Afiliados,Cartão de Crédito,683,7046.88,8644.73,7813.09,0,0.045,1,1.227,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,39.07
+CLI-000368,Parcerias & Afiliados,Cartão de Crédito,604,2817.72,3438.7,2237.18,115,0.045,19,1.22,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1118.59
+CLI-000369,Trafego Pago,Cartão de Crédito,513,8472.75,6359.27,4354.4,0,0.079,27,0.751,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,43.54
+CLI-000370,Member-get-Member,Cartão de Crédito,556,4717.59,3247.4,2062.23,0,0.079,1,0.688,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.62
+CLI-000371,Parcerias & Afiliados,Cartão de Crédito,424,1753.93,2309.14,913.8,0,0.079,9,1.317,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,9.14
+CLI-000372,Organico,Cartão de Crédito,707,4239.35,1675.55,1417.27,0,0.045,20,0.395,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.09
+CLI-000373,Trafego Pago,Cartão de Crédito,643,5878.79,4221.26,1813.62,0,0.045,14,0.718,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.07
+CLI-000374,Trafego Pago,Empréstimo Pessoal,548,3986.62,3349.43,2004.9,0,0.079,34,0.84,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.05
+CLI-000375,Organico,Cartão de Crédito,763,6324.66,4082.43,2423.73,0,0.029,2,0.645,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000376,Organico,Cartão de Crédito,845,3980.24,3274.46,1723.76,0,0.029,42,0.823,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000377,Member-get-Member,Empréstimo Pessoal,426,2518.47,778.17,469.69,0,0.079,8,0.309,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,4.7
+CLI-000378,Trafego Pago,Empréstimo Pessoal,750,4741.09,4858.79,3592.33,0,0.029,21,1.025,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000379,Trafego Pago,Cheque Especial,762,4938.16,3659.58,1998.77,45,0.029,47,0.741,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,199.88
+CLI-000380,Parcerias & Afiliados,Empréstimo Pessoal,453,3593.66,4212.4,1932.15,115,0.079,32,1.172,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,966.08
+CLI-000381,Trafego Pago,Empréstimo Pessoal,722,7659.76,5576.46,5006.0,0,0.045,47,0.728,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,25.03
+CLI-000382,Member-get-Member,Cartão de Crédito,547,3235.06,897.06,862.63,20,0.079,1,0.277,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,25.88
+CLI-000383,Parcerias & Afiliados,Cartão de Crédito,801,5543.77,6868.71,4388.47,0,0.029,34,1.239,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000384,Trafego Pago,Cartão de Crédito,699,4842.01,2543.12,1414.03,20,0.045,4,0.525,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,42.42
+CLI-000385,Trafego Pago,Cartão de Crédito,897,3508.74,1945.14,738.99,0,0.029,29,0.554,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000386,Member-get-Member,Cheque Especial,477,2635.58,881.01,328.81,0,0.079,16,0.334,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,3.29
+CLI-000387,Parcerias & Afiliados,Cartão de Crédito,766,4915.55,5514.2,3294.82,0,0.029,37,1.122,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000388,Member-get-Member,Cartão de Crédito,502,10118.17,3326.02,3113.33,0,0.079,6,0.329,Baixo (<550),Acima de R$ 10.000,Em Dia (D0),0,B,0.01,31.13
+CLI-000389,Organico,Cartão de Crédito,775,6036.91,3830.15,3103.75,0,0.029,43,0.634,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000390,Member-get-Member,Cartão de Crédito,420,2203.9,711.57,405.62,0,0.079,23,0.323,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,4.06
+CLI-000391,Parcerias & Afiliados,Cartão de Crédito,438,1633.74,1352.59,1298.31,180,0.079,25,0.828,Baixo (<550),Até R$ 2.500,Inadimplente (D90+),1,G,0.7,908.82
+CLI-000392,Organico,Cartão de Crédito,745,6323.73,2225.3,1379.95,0,0.045,27,0.352,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.9
+CLI-000393,Trafego Pago,Cheque Especial,672,4507.31,3631.86,1904.47,0,0.045,2,0.806,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.52
+CLI-000394,Parcerias & Afiliados,Cartão de Crédito,486,6799.2,5048.88,3123.25,0,0.079,15,0.743,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,31.23
+CLI-000395,Organico,Empréstimo Pessoal,423,2893.98,912.87,441.16,0,0.079,34,0.315,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,4.41
+CLI-000396,Trafego Pago,Empréstimo Pessoal,483,4821.67,4154.47,3772.06,20,0.079,46,0.862,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,113.16
+CLI-000397,Parcerias & Afiliados,Cartão de Crédito,706,6512.6,7471.27,4314.95,0,0.045,47,1.147,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,21.57
+CLI-000398,Trafego Pago,Cartão de Crédito,610,3855.63,2557.49,1955.25,0,0.045,26,0.663,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.78
+CLI-000399,Trafego Pago,Empréstimo Pessoal,744,4218.2,2943.57,1751.72,0,0.045,13,0.698,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.76
+CLI-000400,Trafego Pago,Cartão de Crédito,737,4865.17,3184.87,2924.0,0,0.045,23,0.655,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.62
+CLI-000401,Trafego Pago,Cheque Especial,682,5722.73,5879.34,4437.14,20,0.045,22,1.027,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,133.11
+CLI-000402,Member-get-Member,Cartão de Crédito,500,4207.55,1227.25,807.04,240,0.079,19,0.292,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,807.04
+CLI-000403,Parcerias & Afiliados,Empréstimo Pessoal,660,6743.39,5305.8,2298.74,0,0.045,17,0.787,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.49
+CLI-000404,Organico,Empréstimo Pessoal,428,3382.16,1197.4,1099.46,0,0.079,41,0.354,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.99
+CLI-000405,Member-get-Member,Cartão de Crédito,633,3018.16,1256.33,872.51,0,0.045,19,0.416,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.36
+CLI-000406,Member-get-Member,Cartão de Crédito,447,9960.1,2822.63,1494.82,0,0.079,2,0.283,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,14.95
+CLI-000407,Trafego Pago,Cheque Especial,685,3850.13,2215.12,2000.46,0,0.045,34,0.575,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.0
+CLI-000408,Parcerias & Afiliados,Cartão de Crédito,693,3913.1,4268.07,1640.21,0,0.045,32,1.091,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.2
+CLI-000409,Organico,Cartão de Crédito,403,3882.5,1533.43,840.12,0,0.079,18,0.395,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.4
+CLI-000410,Member-get-Member,Cartão de Crédito,513,4375.66,1769.04,1217.46,0,0.079,30,0.404,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,12.17
+CLI-000411,Parcerias & Afiliados,Cartão de Crédito,514,3694.86,4357.14,2457.79,0,0.079,45,1.179,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,24.58
+CLI-000412,Parcerias & Afiliados,Empréstimo Pessoal,485,4165.01,3673.66,2389.14,0,0.079,44,0.882,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.89
+CLI-000413,Organico,Empréstimo Pessoal,736,4756.47,3193.72,1649.62,0,0.045,38,0.671,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.25
+CLI-000414,Member-get-Member,Cartão de Crédito,702,5036.81,3055.44,1319.8,0,0.045,28,0.607,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.6
+CLI-000415,Organico,Empréstimo Pessoal,656,2455.16,1550.8,578.79,0,0.045,2,0.632,Médio (550-699),Até R$ 2.500,Em Dia (D0),0,A,0.005,2.89
+CLI-000416,Organico,Cartão de Crédito,531,9714.87,4096.14,1840.47,0,0.079,25,0.422,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,18.4
+CLI-000417,Organico,Cartão de Crédito,456,3889.0,1294.34,1230.08,0,0.079,39,0.333,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,12.3
+CLI-000418,Parcerias & Afiliados,Cartão de Crédito,754,5987.46,5108.6,3639.9,115,0.029,40,0.853,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1819.95
+CLI-000419,Organico,Cheque Especial,449,2519.45,878.07,577.81,0,0.079,37,0.349,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.78
+CLI-000420,Member-get-Member,Cartão de Crédito,458,3445.66,926.1,548.37,0,0.079,47,0.269,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.48
+CLI-000421,Parcerias & Afiliados,Cartão de Crédito,610,3584.52,3459.43,2754.76,0,0.045,25,0.965,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,13.77
+CLI-000422,Organico,Cartão de Crédito,899,8937.36,5547.14,2435.16,0,0.029,6,0.621,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000423,Organico,Empréstimo Pessoal,868,4329.87,2586.44,1355.2,0,0.029,24,0.597,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000424,Organico,Cartão de Crédito,498,5768.06,2729.55,2083.24,180,0.079,15,0.473,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,1458.27
+CLI-000425,Trafego Pago,Cartão de Crédito,673,3766.97,3340.93,2177.65,0,0.045,40,0.887,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.89
+CLI-000426,Parcerias & Afiliados,Empréstimo Pessoal,808,4344.03,4511.83,3768.09,45,0.029,37,1.039,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,376.81
+CLI-000427,Organico,Cartão de Crédito,726,4419.37,2074.39,1898.44,0,0.045,20,0.469,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.49
+CLI-000428,Parcerias & Afiliados,Cartão de Crédito,441,7142.23,7459.4,6480.17,45,0.079,19,1.044,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,648.02
+CLI-000429,Organico,Cartão de Crédito,639,2651.75,1755.6,818.2,0,0.045,8,0.662,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.09
+CLI-000430,Parcerias & Afiliados,Cartão de Crédito,340,2295.75,2522.65,1028.3,45,0.079,3,1.099,Baixo (<550),Até R$ 2.500,Alerta (D16-D60),0,D,0.1,102.83
+CLI-000431,Member-get-Member,Cartão de Crédito,767,2938.95,2802.22,1279.91,0,0.029,15,0.953,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000432,Parcerias & Afiliados,Empréstimo Pessoal,799,3636.55,3531.22,2979.02,0,0.029,12,0.971,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000433,Parcerias & Afiliados,Cartão de Crédito,818,3952.64,3537.17,3274.41,0,0.029,13,0.895,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000434,Parcerias & Afiliados,Empréstimo Pessoal,750,3101.64,3503.41,3268.8,115,0.029,47,1.13,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1634.4
+CLI-000435,Organico,Cheque Especial,508,3260.65,1582.52,851.2,0,0.079,33,0.485,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.51
+CLI-000436,Organico,Cartão de Crédito,761,2886.78,2447.21,2152.11,0,0.029,26,0.848,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000437,Organico,Cartão de Crédito,503,2960.43,1009.77,694.55,0,0.079,9,0.341,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.95
+CLI-000438,Trafego Pago,Cheque Especial,800,7768.87,5824.78,5058.0,0,0.029,40,0.75,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000439,Parcerias & Afiliados,Cartão de Crédito,792,5701.84,5405.27,3759.2,0,0.029,31,0.948,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000440,Parcerias & Afiliados,Empréstimo Pessoal,667,4972.22,6582.05,2908.69,75,0.045,25,1.324,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,872.61
+CLI-000441,Member-get-Member,Empréstimo Pessoal,453,2849.74,1191.65,476.55,20,0.079,22,0.418,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,14.3
+CLI-000442,Organico,Cartão de Crédito,823,3338.19,2699.64,2572.89,0,0.029,26,0.809,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000443,Parcerias & Afiliados,Cartão de Crédito,654,3228.14,2944.22,1820.28,0,0.045,40,0.912,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.1
+CLI-000444,Organico,Cartão de Crédito,548,4280.95,1500.67,856.62,0,0.079,34,0.351,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.57
+CLI-000445,Organico,Cartão de Crédito,509,6077.91,1543.76,886.85,115,0.079,23,0.254,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,443.42
+CLI-000446,Parcerias & Afiliados,Cartão de Crédito,752,6776.63,6885.04,4053.42,0,0.029,32,1.016,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000447,Member-get-Member,Cartão de Crédito,782,6171.82,6651.81,6288.28,0,0.029,44,1.078,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000448,Trafego Pago,Empréstimo Pessoal,483,3194.43,2784.9,1084.73,20,0.079,16,0.872,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,32.54
+CLI-000449,Organico,Cheque Especial,707,4788.98,2008.72,853.72,0,0.045,43,0.419,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.27
+CLI-000450,Trafego Pago,Empréstimo Pessoal,655,4135.54,3751.84,3179.61,0,0.045,29,0.907,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,15.9
+CLI-000451,Organico,Cartão de Crédito,623,4226.2,2543.37,1770.51,0,0.045,9,0.602,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.85
+CLI-000452,Member-get-Member,Cartão de Crédito,741,10992.54,4857.48,2093.47,0,0.045,46,0.442,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,10.47
+CLI-000453,Parcerias & Afiliados,Cartão de Crédito,453,2263.55,2442.85,908.03,75,0.079,33,1.079,Baixo (<550),Até R$ 2.500,Crítico (D61-D90),0,E,0.3,272.41
+CLI-000454,Organico,Cartão de Crédito,619,4167.5,2349.77,1154.37,0,0.045,19,0.564,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.77
+CLI-000455,Organico,Cheque Especial,739,7652.42,4927.59,2534.31,0,0.045,11,0.644,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.67
+CLI-000456,Organico,Cartão de Crédito,445,2443.6,680.15,244.14,20,0.079,44,0.278,Baixo (<550),Até R$ 2.500,Alerta (D16-D60),0,C,0.03,7.32
+CLI-000457,Member-get-Member,Cartão de Crédito,455,3229.63,945.43,459.61,180,0.079,39,0.293,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,321.73
+CLI-000458,Trafego Pago,Empréstimo Pessoal,636,3818.38,2978.85,2428.18,75,0.045,3,0.78,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,728.45
+CLI-000459,Parcerias & Afiliados,Cartão de Crédito,658,4281.46,2972.86,2642.64,20,0.045,30,0.694,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,79.28
+CLI-000460,Parcerias & Afiliados,Cartão de Crédito,703,2996.7,2821.0,2583.72,0,0.045,6,0.941,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.92
+CLI-000461,Trafego Pago,Cartão de Crédito,443,5243.18,4922.38,2932.0,115,0.079,14,0.939,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1466.0
+CLI-000462,Organico,Cartão de Crédito,476,5490.38,1545.19,851.76,0,0.079,27,0.281,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,8.52
+CLI-000463,Member-get-Member,Empréstimo Pessoal,634,5527.64,2824.52,2767.78,0,0.045,12,0.511,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.84
+CLI-000464,Trafego Pago,Cartão de Crédito,706,3611.96,3773.16,3149.4,0,0.045,25,1.045,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,15.75
+CLI-000465,Trafego Pago,Cheque Especial,764,5036.22,3981.68,2741.51,75,0.029,21,0.791,Alto (700-849),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,822.45
+CLI-000466,Parcerias & Afiliados,Empréstimo Pessoal,739,3665.16,3651.91,1864.32,0,0.045,28,0.996,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.32
+CLI-000467,Parcerias & Afiliados,Empréstimo Pessoal,520,3782.63,3921.07,2166.09,0,0.079,38,1.037,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,21.66
+CLI-000468,Member-get-Member,Cartão de Crédito,670,11419.0,4740.04,3198.01,0,0.045,8,0.415,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,15.99
+CLI-000469,Organico,Cartão de Crédito,617,4684.56,1880.89,1300.66,0,0.045,38,0.402,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.5
+CLI-000470,Trafego Pago,Empréstimo Pessoal,683,3258.82,2869.75,1029.14,0,0.045,11,0.881,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.15
+CLI-000471,Trafego Pago,Cartão de Crédito,621,4844.28,3549.78,3387.99,0,0.045,2,0.733,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.94
+CLI-000472,Trafego Pago,Cartão de Crédito,638,3012.3,2039.93,1453.72,0,0.045,21,0.677,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.27
+CLI-000473,Organico,Empréstimo Pessoal,630,3116.55,1125.03,811.34,0,0.045,15,0.361,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.06
+CLI-000474,Organico,Cartão de Crédito,656,3321.4,2146.02,1037.01,0,0.045,9,0.646,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.19
+CLI-000475,Organico,Empréstimo Pessoal,377,3277.18,828.87,689.57,0,0.079,20,0.253,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.9
+CLI-000476,Trafego Pago,Cheque Especial,778,6935.71,6372.12,5189.94,0,0.029,41,0.919,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000477,Trafego Pago,Empréstimo Pessoal,500,5347.45,3879.81,1590.53,0,0.079,28,0.726,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,15.91
+CLI-000478,Trafego Pago,Cartão de Crédito,787,5941.97,4987.16,3614.93,20,0.029,35,0.839,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,108.45
+CLI-000479,Parcerias & Afiliados,Empréstimo Pessoal,434,2713.79,2251.65,1721.75,0,0.079,8,0.83,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.22
+CLI-000480,Trafego Pago,Cartão de Crédito,769,4135.88,2508.76,2198.7,0,0.029,4,0.607,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000481,Trafego Pago,Empréstimo Pessoal,802,5467.0,4401.09,2111.81,115,0.029,16,0.805,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1055.9
+CLI-000482,Organico,Empréstimo Pessoal,785,4072.46,4108.67,3709.76,115,0.029,37,1.009,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1854.88
+CLI-000483,Trafego Pago,Empréstimo Pessoal,589,4030.29,2529.55,1620.77,0,0.079,42,0.628,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.21
+CLI-000484,Trafego Pago,Cartão de Crédito,787,5767.47,4349.18,1786.69,0,0.029,5,0.754,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000485,Organico,Cartão de Crédito,673,4143.14,2094.89,872.61,0,0.045,23,0.506,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.36
+CLI-000486,Trafego Pago,Cartão de Crédito,441,4478.11,2858.78,1356.83,0,0.079,19,0.638,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.57
+CLI-000487,Trafego Pago,Cartão de Crédito,599,8655.61,7111.89,3756.02,0,0.079,35,0.822,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,37.56
+CLI-000488,Organico,Cartão de Crédito,465,3874.6,1087.81,720.93,0,0.079,10,0.281,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.21
+CLI-000489,Trafego Pago,Cartão de Crédito,670,7377.36,5847.43,4804.91,0,0.045,23,0.793,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,24.02
+CLI-000490,Trafego Pago,Cartão de Crédito,511,5332.29,3117.0,1457.63,20,0.079,40,0.585,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,43.73
+CLI-000491,Parcerias & Afiliados,Empréstimo Pessoal,699,3077.61,3040.33,2965.45,0,0.045,22,0.988,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.83
+CLI-000492,Parcerias & Afiliados,Cheque Especial,692,3355.91,2927.07,1322.33,0,0.045,37,0.872,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.61
+CLI-000493,Parcerias & Afiliados,Cartão de Crédito,568,3304.7,3191.49,2322.15,0,0.079,30,0.966,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.22
+CLI-000494,Trafego Pago,Empréstimo Pessoal,723,3670.31,2762.71,2583.78,0,0.045,29,0.753,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.92
+CLI-000495,Parcerias & Afiliados,Empréstimo Pessoal,739,4684.04,5943.0,5197.03,0,0.045,13,1.269,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,25.99
+CLI-000496,Trafego Pago,Cartão de Crédito,619,5727.45,4480.1,3396.68,0,0.045,47,0.782,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.98
+CLI-000497,Trafego Pago,Cartão de Crédito,608,7465.19,7127.11,5707.11,0,0.045,12,0.955,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,28.54
+CLI-000498,Trafego Pago,Empréstimo Pessoal,680,5231.56,3366.34,1462.84,0,0.045,44,0.643,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.31
+CLI-000499,Trafego Pago,Cheque Especial,711,4110.42,2917.75,1038.97,0,0.045,47,0.71,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.19
+CLI-000500,Trafego Pago,Empréstimo Pessoal,680,2648.39,1494.81,932.03,75,0.045,25,0.564,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,279.61
+CLI-000501,Parcerias & Afiliados,Cheque Especial,625,4661.47,4404.14,1789.83,45,0.045,41,0.945,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,178.98
+CLI-000502,Member-get-Member,Cheque Especial,740,4873.51,2846.35,1637.74,0,0.045,34,0.584,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.19
+CLI-000503,Member-get-Member,Cartão de Crédito,536,4636.48,2088.04,1025.14,0,0.079,35,0.45,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.25
+CLI-000504,Trafego Pago,Cartão de Crédito,824,11554.16,9498.74,8808.17,0,0.029,4,0.822,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000505,Trafego Pago,Cartão de Crédito,685,7610.26,6552.72,5926.51,0,0.045,7,0.861,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,29.63
+CLI-000506,Parcerias & Afiliados,Cheque Especial,719,6388.18,5001.2,4330.71,240,0.045,4,0.783,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,4330.71
+CLI-000507,Trafego Pago,Cartão de Crédito,755,3643.61,1984.07,1586.83,0,0.029,2,0.545,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000508,Parcerias & Afiliados,Cartão de Crédito,676,3938.13,4692.17,2097.71,0,0.045,40,1.191,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.49
+CLI-000509,Trafego Pago,Empréstimo Pessoal,725,4641.94,2844.09,1082.1,0,0.045,9,0.613,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.41
+CLI-000510,Organico,Cartão de Crédito,670,3620.99,1382.89,1053.69,0,0.045,1,0.382,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.27
+CLI-000511,Organico,Empréstimo Pessoal,475,5113.03,2427.17,1831.6,0,0.079,45,0.475,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,18.32
+CLI-000512,Parcerias & Afiliados,Cartão de Crédito,529,4950.0,6463.42,3766.48,45,0.079,14,1.306,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,376.65
+CLI-000513,Organico,Cheque Especial,444,2748.33,1088.29,704.99,0,0.079,39,0.396,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.05
+CLI-000514,Trafego Pago,Empréstimo Pessoal,729,7579.95,5486.25,3610.85,115,0.045,46,0.724,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1805.42
+CLI-000515,Trafego Pago,Cartão de Crédito,767,5071.01,4880.6,2445.94,0,0.029,25,0.962,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000516,Organico,Empréstimo Pessoal,745,3014.22,1270.95,696.39,0,0.045,44,0.422,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.48
+CLI-000517,Trafego Pago,Cartão de Crédito,793,4880.46,3662.45,2247.23,0,0.029,46,0.75,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000518,Parcerias & Afiliados,Cartão de Crédito,717,5272.07,4757.6,3473.06,20,0.045,7,0.902,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,104.19
+CLI-000519,Organico,Empréstimo Pessoal,502,6345.01,2973.34,2831.11,45,0.079,7,0.469,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,283.11
+CLI-000520,Parcerias & Afiliados,Empréstimo Pessoal,594,3960.97,5056.78,3485.36,45,0.079,18,1.277,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,348.54
+CLI-000521,Member-get-Member,Cartão de Crédito,718,6495.23,3753.01,3042.31,0,0.045,27,0.578,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.21
+CLI-000522,Trafego Pago,Cartão de Crédito,838,5399.13,3148.44,2702.65,0,0.029,37,0.583,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000523,Organico,Empréstimo Pessoal,568,2866.24,1486.91,626.75,0,0.079,9,0.519,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.27
+CLI-000524,Trafego Pago,Cartão de Crédito,748,3238.76,2117.49,1612.4,0,0.045,10,0.654,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.06
+CLI-000525,Organico,Cartão de Crédito,522,6832.04,3155.07,2062.56,45,0.079,15,0.462,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,206.26
+CLI-000526,Trafego Pago,Cartão de Crédito,604,7264.81,4341.9,3085.49,0,0.045,13,0.598,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.43
+CLI-000527,Member-get-Member,Cartão de Crédito,553,4942.8,1823.94,682.52,0,0.079,45,0.369,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.83
+CLI-000528,Member-get-Member,Empréstimo Pessoal,625,8348.65,4980.39,4586.52,0,0.045,19,0.597,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,22.93
+CLI-000529,Parcerias & Afiliados,Cartão de Crédito,732,7160.15,6919.82,6575.59,20,0.045,41,0.966,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,197.27
+CLI-000530,Trafego Pago,Cartão de Crédito,666,6006.59,5797.21,2041.74,0,0.045,3,0.965,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.21
+CLI-000531,Parcerias & Afiliados,Cheque Especial,658,3450.84,2466.07,1193.72,75,0.045,5,0.715,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,358.12
+CLI-000532,Parcerias & Afiliados,Cartão de Crédito,591,9203.03,11022.61,5109.23,0,0.079,38,1.198,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,51.09
+CLI-000533,Trafego Pago,Empréstimo Pessoal,566,5418.67,2951.01,2485.41,0,0.079,12,0.545,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,24.85
+CLI-000534,Parcerias & Afiliados,Cartão de Crédito,700,4160.98,2844.72,2067.52,0,0.045,4,0.684,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.34
+CLI-000535,Organico,Empréstimo Pessoal,576,3504.1,1792.21,827.5,20,0.079,28,0.511,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,24.82
+CLI-000536,Organico,Empréstimo Pessoal,730,5258.14,2247.6,1939.23,0,0.045,7,0.427,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.7
+CLI-000537,Trafego Pago,Empréstimo Pessoal,442,2294.06,1919.45,1099.25,0,0.079,3,0.837,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,10.99
+CLI-000538,Organico,Cartão de Crédito,493,5612.57,1410.58,903.25,20,0.079,20,0.251,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,27.1
+CLI-000539,Organico,Cartão de Crédito,493,2996.85,760.21,451.57,20,0.079,26,0.254,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,13.55
+CLI-000540,Parcerias & Afiliados,Empréstimo Pessoal,529,4977.44,5716.86,3878.72,115,0.079,25,1.149,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1939.36
+CLI-000541,Member-get-Member,Cartão de Crédito,798,4232.49,3047.6,1988.53,0,0.029,28,0.72,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000542,Trafego Pago,Cartão de Crédito,388,3547.49,3084.96,1613.4,0,0.079,2,0.87,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.13
+CLI-000543,Parcerias & Afiliados,Cartão de Crédito,489,3188.39,3710.32,2291.01,115,0.079,14,1.164,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1145.51
+CLI-000544,Member-get-Member,Cheque Especial,740,4578.0,1697.37,1565.4,0,0.045,17,0.371,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.83
+CLI-000545,Organico,Empréstimo Pessoal,779,10374.19,10924.06,7284.42,0,0.029,14,1.053,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000546,Trafego Pago,Cartão de Crédito,785,8347.99,5559.1,5155.08,0,0.029,27,0.666,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000547,Trafego Pago,Empréstimo Pessoal,540,4972.66,3627.61,2526.92,0,0.079,11,0.73,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,25.27
+CLI-000548,Organico,Cartão de Crédito,582,4394.77,1671.44,1394.57,0,0.079,30,0.38,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.95
+CLI-000549,Parcerias & Afiliados,Cartão de Crédito,632,6322.46,7730.4,4135.47,45,0.045,44,1.223,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,413.55
+CLI-000550,Trafego Pago,Cartão de Crédito,642,7154.61,5862.36,4971.05,0,0.045,32,0.819,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,24.86
+CLI-000551,Trafego Pago,Cartão de Crédito,736,3728.62,2945.42,1521.38,0,0.045,19,0.79,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.61
+CLI-000552,Organico,Cartão de Crédito,439,3954.16,1907.08,690.97,0,0.079,21,0.482,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.91
+CLI-000553,Organico,Empréstimo Pessoal,748,2964.36,1384.58,624.8,20,0.045,28,0.467,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,18.74
+CLI-000554,Member-get-Member,Empréstimo Pessoal,687,7246.19,4795.33,1743.78,0,0.045,35,0.662,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.72
+CLI-000555,Organico,Cartão de Crédito,579,10728.86,6457.6,6113.08,0,0.079,15,0.602,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,B,0.01,61.13
+CLI-000556,Organico,Cartão de Crédito,690,4840.19,3267.05,3201.66,0,0.045,2,0.675,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.01
+CLI-000557,Trafego Pago,Cartão de Crédito,728,2746.34,2750.72,2283.66,20,0.045,34,1.002,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,68.51
+CLI-000558,Trafego Pago,Cheque Especial,471,5344.24,5586.28,2335.74,0,0.079,32,1.045,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,23.36
+CLI-000559,Trafego Pago,Cheque Especial,641,3415.52,2029.26,1859.48,0,0.045,5,0.594,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.3
+CLI-000560,Trafego Pago,Cheque Especial,426,3134.7,2955.74,2419.51,0,0.079,30,0.943,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,24.2
+CLI-000561,Organico,Cartão de Crédito,545,5569.97,2462.49,1377.31,0,0.079,4,0.442,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,13.77
+CLI-000562,Organico,Cartão de Crédito,775,5366.43,5250.53,3499.14,0,0.029,31,0.978,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000563,Parcerias & Afiliados,Cartão de Crédito,605,3791.61,3224.55,2472.93,0,0.045,35,0.85,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.36
+CLI-000564,Parcerias & Afiliados,Cartão de Crédito,801,4087.9,5342.16,1950.7,0,0.029,1,1.307,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000565,Parcerias & Afiliados,Cartão de Crédito,727,5012.08,4014.38,2673.46,45,0.045,35,0.801,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,267.35
+CLI-000566,Parcerias & Afiliados,Cartão de Crédito,801,4382.35,4370.16,3545.99,75,0.029,6,0.997,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,1063.8
+CLI-000567,Parcerias & Afiliados,Cheque Especial,800,3619.58,3662.25,1716.06,0,0.029,13,1.012,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000568,Organico,Cartão de Crédito,434,3567.67,1015.53,639.37,0,0.079,34,0.285,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.39
+CLI-000569,Trafego Pago,Cartão de Crédito,451,4720.62,4268.99,2926.37,0,0.079,17,0.904,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,29.26
+CLI-000570,Trafego Pago,Empréstimo Pessoal,618,4247.8,2428.28,1975.18,0,0.045,46,0.572,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.88
+CLI-000571,Trafego Pago,Cartão de Crédito,567,2787.51,2477.75,2372.71,0,0.079,45,0.889,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.73
+CLI-000572,Parcerias & Afiliados,Empréstimo Pessoal,681,6838.27,8406.49,7434.81,0,0.045,47,1.229,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,37.17
+CLI-000573,Trafego Pago,Cartão de Crédito,621,2213.43,1568.07,1162.81,0,0.045,5,0.708,Médio (550-699),Até R$ 2.500,Em Dia (D0),0,A,0.005,5.81
+CLI-000574,Parcerias & Afiliados,Empréstimo Pessoal,720,4132.04,4697.16,3371.12,0,0.045,9,1.137,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.86
+CLI-000575,Member-get-Member,Cartão de Crédito,732,3949.41,1599.0,1167.28,0,0.045,9,0.405,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.84
+CLI-000576,Trafego Pago,Cartão de Crédito,827,5301.58,5137.88,3562.93,0,0.029,28,0.969,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000577,Member-get-Member,Empréstimo Pessoal,513,5342.4,2554.99,989.8,0,0.079,21,0.478,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,9.9
+CLI-000578,Trafego Pago,Cartão de Crédito,639,7137.34,4319.26,3411.9,0,0.045,36,0.605,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.06
+CLI-000579,Member-get-Member,Cartão de Crédito,721,3817.1,2260.3,1811.16,0,0.045,14,0.592,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.06
+CLI-000580,Trafego Pago,Cartão de Crédito,380,5065.93,4004.93,2694.77,0,0.079,10,0.791,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,26.95
+CLI-000581,Trafego Pago,Cartão de Crédito,839,5417.43,4355.81,3913.02,0,0.029,31,0.804,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000582,Trafego Pago,Empréstimo Pessoal,687,2880.38,2580.55,1996.4,0,0.045,30,0.896,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.98
+CLI-000583,Organico,Cartão de Crédito,579,9926.07,5172.07,2991.93,0,0.079,33,0.521,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,29.92
+CLI-000584,Trafego Pago,Cartão de Crédito,506,2616.1,2197.97,796.56,0,0.079,15,0.84,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.97
+CLI-000585,Member-get-Member,Cartão de Crédito,613,5287.05,2277.74,882.1,0,0.045,25,0.431,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,4.41
+CLI-000586,Parcerias & Afiliados,Empréstimo Pessoal,758,5589.05,5123.52,2928.77,0,0.029,44,0.917,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000587,Organico,Cartão de Crédito,769,5391.43,5983.51,3836.19,0,0.029,29,1.11,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000588,Trafego Pago,Empréstimo Pessoal,492,3501.02,2040.04,928.48,115,0.079,44,0.583,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,464.24
+CLI-000589,Organico,Empréstimo Pessoal,773,6630.95,6303.1,2957.9,75,0.029,21,0.951,Alto (700-849),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,887.37
+CLI-000590,Organico,Cartão de Crédito,651,2891.2,1198.4,593.25,0,0.045,3,0.414,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,2.97
+CLI-000591,Member-get-Member,Empréstimo Pessoal,366,3789.96,1714.59,1443.21,0,0.079,36,0.452,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.43
+CLI-000592,Trafego Pago,Cartão de Crédito,624,3746.09,3105.5,2595.92,45,0.045,22,0.829,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,259.59
+CLI-000593,Trafego Pago,Cartão de Crédito,658,3698.88,2724.6,1610.92,0,0.045,2,0.737,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.05
+CLI-000594,Trafego Pago,Empréstimo Pessoal,421,4826.2,3166.75,1452.24,0,0.079,7,0.656,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.52
+CLI-000595,Organico,Cheque Especial,587,6859.18,3449.45,1448.33,0,0.079,15,0.503,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,14.48
+CLI-000596,Organico,Cartão de Crédito,703,4225.61,2895.24,1172.26,0,0.045,9,0.685,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.86
+CLI-000597,Parcerias & Afiliados,Cartão de Crédito,778,6524.64,6548.29,3906.09,0,0.029,33,1.004,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000598,Parcerias & Afiliados,Cartão de Crédito,730,4888.63,4777.22,1809.09,75,0.045,29,0.977,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,542.73
+CLI-000599,Member-get-Member,Cartão de Crédito,806,3839.38,3989.24,2234.73,0,0.029,16,1.039,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000600,Trafego Pago,Cartão de Crédito,716,4376.67,3168.71,3028.55,0,0.045,4,0.724,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,15.14
+CLI-000601,Trafego Pago,Cartão de Crédito,557,3920.75,2938.2,1967.79,0,0.079,4,0.749,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,19.68
+CLI-000602,Parcerias & Afiliados,Cartão de Crédito,660,3682.12,3273.66,2842.41,45,0.045,45,0.889,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,284.24
+CLI-000603,Member-get-Member,Cartão de Crédito,499,5020.65,1415.7,610.79,0,0.079,17,0.282,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,6.11
+CLI-000604,Parcerias & Afiliados,Empréstimo Pessoal,566,4806.59,5477.99,2842.47,0,0.079,6,1.14,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,28.42
+CLI-000605,Member-get-Member,Empréstimo Pessoal,734,3077.83,2017.7,1909.4,0,0.045,34,0.656,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.55
+CLI-000606,Parcerias & Afiliados,Empréstimo Pessoal,598,2696.9,3417.56,2021.96,115,0.079,41,1.267,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1010.98
+CLI-000607,Member-get-Member,Cartão de Crédito,480,4965.28,2287.98,1735.42,0,0.079,6,0.461,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.35
+CLI-000608,Organico,Cartão de Crédito,820,3953.77,3415.31,3295.64,0,0.029,45,0.864,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000609,Parcerias & Afiliados,Cartão de Crédito,762,5424.67,4632.15,3228.59,115,0.029,35,0.854,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1614.3
+CLI-000610,Trafego Pago,Cartão de Crédito,461,5732.77,4929.67,2673.7,75,0.079,12,0.86,Baixo (<550),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,802.11
+CLI-000611,Trafego Pago,Cartão de Crédito,376,2421.75,2485.25,1702.71,0,0.079,37,1.026,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,17.03
+CLI-000612,Parcerias & Afiliados,Cartão de Crédito,635,2958.99,3398.37,1306.41,180,0.045,20,1.148,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,914.49
+CLI-000613,Member-get-Member,Empréstimo Pessoal,566,8902.1,4657.55,1959.86,0,0.079,30,0.523,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,19.6
+CLI-000614,Member-get-Member,Cartão de Crédito,504,4876.87,2017.84,715.36,0,0.079,6,0.414,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.15
+CLI-000615,Trafego Pago,Empréstimo Pessoal,427,3434.59,3196.17,2899.09,115,0.079,12,0.931,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1449.54
+CLI-000616,Parcerias & Afiliados,Cartão de Crédito,907,4051.0,5170.35,3996.2,0,0.029,37,1.276,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000617,Parcerias & Afiliados,Empréstimo Pessoal,751,4128.79,4841.17,2604.3,0,0.029,38,1.173,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000618,Trafego Pago,Cartão de Crédito,715,3336.22,2510.26,1228.35,0,0.045,1,0.752,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.14
+CLI-000619,Organico,Cartão de Crédito,732,6675.84,2975.84,2322.16,0,0.045,11,0.446,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.61
+CLI-000620,Organico,Cartão de Crédito,427,3012.05,1106.84,1028.59,0,0.079,29,0.367,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.29
+CLI-000621,Parcerias & Afiliados,Cheque Especial,869,7612.01,6723.22,3620.17,0,0.029,43,0.883,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000622,Trafego Pago,Cartão de Crédito,674,4076.45,4157.78,2297.52,20,0.045,32,1.02,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,68.93
+CLI-000623,Member-get-Member,Cartão de Crédito,749,3551.84,1874.62,1664.98,0,0.045,34,0.528,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.32
+CLI-000624,Trafego Pago,Cartão de Crédito,715,4145.42,3203.7,2924.42,0,0.045,19,0.773,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.62
+CLI-000625,Member-get-Member,Empréstimo Pessoal,793,2686.45,2155.01,1995.2,0,0.029,3,0.802,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000626,Trafego Pago,Cartão de Crédito,775,4726.89,4068.38,2175.31,0,0.029,36,0.861,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000627,Parcerias & Afiliados,Cartão de Crédito,308,3484.69,3522.44,1499.84,45,0.079,38,1.011,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,149.98
+CLI-000628,Organico,Cartão de Crédito,748,6561.97,2593.07,1626.37,0,0.045,21,0.395,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.13
+CLI-000629,Trafego Pago,Cheque Especial,817,3098.81,3040.97,1630.97,45,0.029,24,0.981,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,163.1
+CLI-000630,Parcerias & Afiliados,Cartão de Crédito,720,7447.83,6730.93,6103.85,75,0.045,12,0.904,Alto (700-849),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1831.16
+CLI-000631,Member-get-Member,Cartão de Crédito,422,5736.29,2013.33,751.13,0,0.079,22,0.351,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,7.51
+CLI-000632,Parcerias & Afiliados,Cheque Especial,515,7222.51,5790.78,4339.29,0,0.079,12,0.802,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,43.39
+CLI-000633,Organico,Cartão de Crédito,671,4573.26,2486.43,2289.74,0,0.045,20,0.544,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.45
+CLI-000634,Trafego Pago,Cartão de Crédito,676,6896.4,6162.48,5948.66,0,0.045,7,0.894,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,29.74
+CLI-000635,Organico,Cartão de Crédito,510,2602.19,1199.31,910.97,0,0.079,29,0.461,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.11
+CLI-000636,Organico,Cartão de Crédito,710,6187.41,2277.35,2159.96,0,0.045,12,0.368,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.8
+CLI-000637,Parcerias & Afiliados,Cartão de Crédito,858,4095.54,5374.44,2137.23,0,0.029,35,1.312,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000638,Parcerias & Afiliados,Cartão de Crédito,537,2544.48,2882.99,1661.6,115,0.079,25,1.133,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,830.8
+CLI-000639,Parcerias & Afiliados,Empréstimo Pessoal,652,3236.35,2764.03,982.59,0,0.045,43,0.854,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.91
+CLI-000640,Member-get-Member,Empréstimo Pessoal,723,4797.54,2022.48,1958.06,0,0.045,11,0.422,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.79
+CLI-000641,Parcerias & Afiliados,Cartão de Crédito,737,3736.86,3220.79,2959.0,0,0.045,13,0.862,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.8
+CLI-000642,Parcerias & Afiliados,Cartão de Crédito,626,5230.94,6524.85,2399.01,0,0.045,12,1.247,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.0
+CLI-000643,Organico,Cartão de Crédito,700,2852.65,1289.36,466.01,0,0.045,30,0.452,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,2.33
+CLI-000644,Organico,Cheque Especial,741,2777.78,1422.19,826.56,0,0.045,6,0.512,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.13
+CLI-000645,Trafego Pago,Cartão de Crédito,384,7301.14,6538.26,3353.34,115,0.079,33,0.896,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1676.67
+CLI-000646,Member-get-Member,Cartão de Crédito,807,6917.99,7705.49,6808.32,20,0.029,39,1.114,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,204.25
+CLI-000647,Organico,Cartão de Crédito,918,3968.86,3916.67,1766.83,0,0.029,32,0.987,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000648,Trafego Pago,Cartão de Crédito,793,4958.54,4563.75,3870.56,0,0.029,7,0.92,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000649,Parcerias & Afiliados,Cartão de Crédito,747,7089.99,5532.05,3868.62,0,0.045,24,0.78,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.34
+CLI-000650,Organico,Empréstimo Pessoal,716,5543.94,3642.88,2141.13,0,0.045,26,0.657,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.71
+CLI-000651,Trafego Pago,Cartão de Crédito,681,4936.65,3306.33,1460.75,0,0.045,19,0.67,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.3
+CLI-000652,Member-get-Member,Cheque Especial,646,7059.36,2787.97,2728.16,0,0.045,22,0.395,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.64
+CLI-000653,Parcerias & Afiliados,Cartão de Crédito,714,3779.42,4966.92,3672.2,45,0.045,36,1.314,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,367.22
+CLI-000654,Organico,Empréstimo Pessoal,671,4710.02,1980.91,1241.66,0,0.045,40,0.421,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.21
+CLI-000655,Member-get-Member,Empréstimo Pessoal,531,4279.34,1191.71,695.73,0,0.079,15,0.278,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.96
+CLI-000656,Trafego Pago,Cheque Especial,799,4563.19,3895.42,3586.16,0,0.029,16,0.854,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000657,Member-get-Member,Cartão de Crédito,872,4585.73,3598.53,3121.19,0,0.029,10,0.785,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000658,Trafego Pago,Cartão de Crédito,444,4212.85,2506.68,2158.37,115,0.079,19,0.595,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1079.18
+CLI-000659,Trafego Pago,Cartão de Crédito,515,4325.41,3635.89,2684.03,115,0.079,26,0.841,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1342.02
+CLI-000660,Trafego Pago,Cartão de Crédito,707,3442.16,3178.72,2890.77,0,0.045,34,0.923,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.45
+CLI-000661,Organico,Cartão de Crédito,753,6515.63,6951.87,3743.9,0,0.029,13,1.067,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000662,Member-get-Member,Cheque Especial,858,3887.35,2672.67,2120.32,0,0.029,11,0.688,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000663,Organico,Cheque Especial,802,4648.8,4306.35,2604.49,0,0.029,2,0.926,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000664,Organico,Cartão de Crédito,617,4076.6,2587.77,1883.89,0,0.045,5,0.635,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.42
+CLI-000665,Trafego Pago,Cartão de Crédito,769,5552.39,3384.57,3312.94,0,0.029,3,0.61,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000666,Parcerias & Afiliados,Empréstimo Pessoal,836,3019.36,2424.87,2352.73,0,0.029,10,0.803,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000667,Parcerias & Afiliados,Cheque Especial,733,6698.37,4465.16,3004.83,20,0.045,33,0.667,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,90.14
+CLI-000668,Member-get-Member,Cartão de Crédito,601,3556.73,1897.95,1350.46,45,0.045,37,0.534,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,135.05
+CLI-000669,Trafego Pago,Cartão de Crédito,723,7638.71,4791.06,4385.32,0,0.045,46,0.627,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,21.93
+CLI-000670,Trafego Pago,Empréstimo Pessoal,670,3966.61,3590.68,3486.37,75,0.045,26,0.905,Médio (550-699),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,1045.91
+CLI-000671,Organico,Cartão de Crédito,853,5034.44,5877.8,4940.43,0,0.029,22,1.168,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000672,Trafego Pago,Cartão de Crédito,708,10310.56,6543.05,2558.77,0,0.045,43,0.635,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,12.79
+CLI-000673,Member-get-Member,Cheque Especial,694,4294.24,2478.57,1371.3,0,0.045,7,0.577,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.86
+CLI-000674,Parcerias & Afiliados,Cheque Especial,690,7617.1,6138.39,5615.61,180,0.045,30,0.806,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,3930.93
+CLI-000675,Trafego Pago,Cheque Especial,670,4720.67,2522.98,2104.32,0,0.045,39,0.534,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.52
+CLI-000676,Trafego Pago,Empréstimo Pessoal,672,5426.14,5009.63,4095.91,0,0.045,24,0.923,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,20.48
+CLI-000677,Member-get-Member,Cartão de Crédito,610,4622.89,2320.24,1788.42,115,0.045,13,0.502,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,894.21
+CLI-000678,Trafego Pago,Cartão de Crédito,369,5674.49,5799.69,3547.18,240,0.079,30,1.022,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,3547.18
+CLI-000679,Organico,Cartão de Crédito,714,3829.6,2056.5,1242.21,0,0.045,47,0.537,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.21
+CLI-000680,Trafego Pago,Cartão de Crédito,428,2805.02,1704.55,1465.28,45,0.079,12,0.608,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,146.53
+CLI-000681,Organico,Cartão de Crédito,729,3920.59,1989.39,1064.49,0,0.045,27,0.507,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.32
+CLI-000682,Organico,Cartão de Crédito,421,4201.5,1238.22,967.6,0,0.079,3,0.295,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.68
+CLI-000683,Organico,Cartão de Crédito,799,4637.54,5182.11,4184.61,0,0.029,11,1.117,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000684,Trafego Pago,Empréstimo Pessoal,688,6125.69,5437.92,4796.63,0,0.045,37,0.888,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,23.98
+CLI-000685,Parcerias & Afiliados,Cartão de Crédito,684,7819.51,6974.41,3846.58,45,0.045,24,0.892,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,384.66
+CLI-000686,Trafego Pago,Cartão de Crédito,459,2890.37,2318.38,1895.02,75,0.079,10,0.802,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,568.51
+CLI-000687,Trafego Pago,Cartão de Crédito,477,3183.37,2790.15,1163.74,115,0.079,16,0.876,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,581.87
+CLI-000688,Member-get-Member,Cartão de Crédito,452,2482.98,1084.57,473.93,0,0.079,6,0.437,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,4.74
+CLI-000689,Parcerias & Afiliados,Empréstimo Pessoal,725,10918.65,7842.84,4807.05,180,0.045,37,0.718,Alto (700-849),Acima de R$ 10.000,Inadimplente (D90+),1,G,0.7,3364.94
+CLI-000690,Trafego Pago,Cartão de Crédito,711,5302.26,2846.37,1095.26,0,0.045,45,0.537,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.48
+CLI-000691,Trafego Pago,Cartão de Crédito,793,5863.67,3430.76,3249.1,0,0.029,5,0.585,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000692,Member-get-Member,Empréstimo Pessoal,756,3316.37,2752.66,2527.48,240,0.029,12,0.83,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,2527.48
+CLI-000693,Organico,Cartão de Crédito,485,4191.54,1506.2,573.6,0,0.079,41,0.359,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.74
+CLI-000694,Trafego Pago,Cartão de Crédito,473,5127.04,3059.01,2686.23,0,0.079,42,0.597,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,26.86
+CLI-000695,Member-get-Member,Cartão de Crédito,668,4264.07,2106.04,1412.29,0,0.045,37,0.494,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.06
+CLI-000696,Trafego Pago,Cartão de Crédito,844,7496.43,5673.69,4494.9,0,0.029,34,0.757,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000697,Parcerias & Afiliados,Empréstimo Pessoal,759,12528.26,9240.15,8397.14,0,0.029,41,0.738,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000698,Trafego Pago,Cartão de Crédito,861,3923.17,3947.68,2816.65,115,0.029,18,1.006,Excelente (>=850),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1408.32
+CLI-000699,Parcerias & Afiliados,Cartão de Crédito,778,3644.1,3875.25,1640.34,0,0.029,43,1.063,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000700,Trafego Pago,Cartão de Crédito,778,3784.47,2758.81,970.07,0,0.029,42,0.729,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000701,Organico,Cartão de Crédito,509,8483.84,3132.17,2076.82,0,0.079,11,0.369,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,20.77
+CLI-000702,Trafego Pago,Cartão de Crédito,709,7061.03,4871.78,4618.53,0,0.045,4,0.69,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,23.09
+CLI-000703,Organico,Empréstimo Pessoal,733,4599.34,2985.04,2121.62,0,0.045,25,0.649,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.61
+CLI-000704,Member-get-Member,Cartão de Crédito,517,4334.01,1672.4,978.27,0,0.079,36,0.386,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.78
+CLI-000705,Trafego Pago,Cartão de Crédito,728,3722.46,2921.46,1079.42,20,0.045,40,0.785,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,32.38
+CLI-000706,Trafego Pago,Cartão de Crédito,552,6243.51,6263.58,5802.81,0,0.079,7,1.003,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,58.03
+CLI-000707,Parcerias & Afiliados,Cartão de Crédito,700,4168.87,5095.43,2833.61,0,0.045,18,1.222,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.17
+CLI-000708,Parcerias & Afiliados,Cartão de Crédito,644,4193.65,5055.5,4014.12,0,0.045,37,1.206,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,20.07
+CLI-000709,Trafego Pago,Empréstimo Pessoal,611,5694.01,3663.78,2884.75,0,0.045,3,0.643,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.42
+CLI-000710,Trafego Pago,Empréstimo Pessoal,615,4225.63,2558.15,1304.52,0,0.045,34,0.605,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.52
+CLI-000711,Member-get-Member,Cartão de Crédito,587,4087.08,2417.65,943.32,0,0.079,14,0.592,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.43
+CLI-000712,Parcerias & Afiliados,Cartão de Crédito,741,4850.85,4737.57,2807.25,0,0.045,2,0.977,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.04
+CLI-000713,Parcerias & Afiliados,Cheque Especial,678,6311.75,7067.07,3885.42,0,0.045,12,1.12,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.43
+CLI-000714,Member-get-Member,Cartão de Crédito,621,8925.44,5500.03,4351.41,0,0.045,35,0.616,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,21.76
+CLI-000715,Parcerias & Afiliados,Cartão de Crédito,680,5813.45,5007.61,4338.91,45,0.045,41,0.861,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,433.89
+CLI-000716,Organico,Cartão de Crédito,730,6462.0,2905.49,1424.1,20,0.045,4,0.45,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,42.72
+CLI-000717,Trafego Pago,Empréstimo Pessoal,670,4345.66,3401.29,2322.35,0,0.045,22,0.783,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.61
+CLI-000718,Organico,Empréstimo Pessoal,761,3922.21,2972.1,1116.27,0,0.029,10,0.758,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000719,Parcerias & Afiliados,Cartão de Crédito,764,6181.38,6853.61,3323.87,0,0.029,33,1.109,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000720,Member-get-Member,Cheque Especial,651,4902.86,2997.39,2487.56,0,0.045,37,0.611,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.44
+CLI-000721,Trafego Pago,Cartão de Crédito,684,3073.15,2374.99,2018.36,180,0.045,46,0.773,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1412.85
+CLI-000722,Trafego Pago,Cartão de Crédito,697,4231.31,3829.31,3213.31,0,0.045,17,0.905,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.07
+CLI-000723,Organico,Cartão de Crédito,792,4828.1,4339.06,1907.9,0,0.029,15,0.899,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000724,Member-get-Member,Cartão de Crédito,716,4041.27,2422.76,1689.03,0,0.045,15,0.6,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.45
+CLI-000725,Organico,Cartão de Crédito,380,7684.2,2306.16,1421.3,0,0.079,36,0.3,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,14.21
+CLI-000726,Organico,Cartão de Crédito,702,5636.25,3430.19,3343.19,0,0.045,21,0.609,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.72
+CLI-000727,Organico,Cartão de Crédito,648,7963.88,4780.66,3643.17,0,0.045,2,0.6,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.22
+CLI-000728,Organico,Empréstimo Pessoal,611,4973.21,2204.68,2070.59,0,0.045,45,0.443,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.35
+CLI-000729,Trafego Pago,Cartão de Crédito,646,4732.43,3865.85,1707.05,0,0.045,5,0.817,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.54
+CLI-000730,Trafego Pago,Cartão de Crédito,749,3653.39,3558.54,2256.29,0,0.045,44,0.974,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.28
+CLI-000731,Trafego Pago,Cartão de Crédito,456,4140.58,2716.22,2271.07,0,0.079,8,0.656,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,22.71
+CLI-000732,Organico,Cartão de Crédito,518,4297.44,1827.77,1063.31,0,0.079,26,0.425,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.63
+CLI-000733,Organico,Empréstimo Pessoal,705,3167.91,2166.5,1621.58,0,0.045,15,0.684,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.11
+CLI-000734,Trafego Pago,Empréstimo Pessoal,639,3813.06,3735.95,2511.95,115,0.045,33,0.98,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1255.97
+CLI-000735,Organico,Empréstimo Pessoal,699,4242.88,2081.27,2029.06,0,0.045,19,0.491,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.15
+CLI-000736,Parcerias & Afiliados,Cartão de Crédito,690,5467.14,5843.24,2685.2,0,0.045,18,1.069,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.43
+CLI-000737,Organico,Cartão de Crédito,802,5846.98,6929.27,6508.45,0,0.029,23,1.185,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000738,Trafego Pago,Cartão de Crédito,782,4120.21,3392.7,2045.76,0,0.029,46,0.823,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000739,Trafego Pago,Cartão de Crédito,786,5822.9,3408.66,2198.03,0,0.029,12,0.585,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000740,Trafego Pago,Cartão de Crédito,530,4021.9,2207.42,1507.71,0,0.079,11,0.549,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.08
+CLI-000741,Organico,Cartão de Crédito,801,2617.55,2788.31,1442.06,0,0.029,4,1.065,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000742,Organico,Cartão de Crédito,485,3495.88,1219.32,1167.02,115,0.079,35,0.349,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,583.51
+CLI-000743,Member-get-Member,Cartão de Crédito,626,6961.16,3037.74,2807.59,0,0.045,32,0.436,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.04
+CLI-000744,Organico,Cartão de Crédito,717,2974.55,1403.05,1351.04,0,0.045,29,0.472,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.76
+CLI-000745,Trafego Pago,Empréstimo Pessoal,349,4044.06,3731.13,3649.27,0,0.079,2,0.923,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,36.49
+CLI-000746,Trafego Pago,Cheque Especial,743,8986.27,6912.73,5336.45,0,0.045,38,0.769,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,26.68
+CLI-000747,Trafego Pago,Cartão de Crédito,457,3104.39,3045.29,1932.42,115,0.079,39,0.981,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,966.21
+CLI-000748,Trafego Pago,Cheque Especial,578,4429.48,4034.53,3574.44,0,0.079,45,0.911,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,35.74
+CLI-000749,Parcerias & Afiliados,Cartão de Crédito,819,3502.54,4597.85,1678.2,0,0.029,44,1.313,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000750,Parcerias & Afiliados,Cheque Especial,762,9200.24,11554.17,10117.69,0,0.029,13,1.256,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000751,Organico,Cheque Especial,452,3977.42,1222.52,810.89,0,0.079,34,0.307,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.11
+CLI-000752,Trafego Pago,Cartão de Crédito,763,4965.89,4325.32,3348.35,0,0.029,19,0.871,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000753,Organico,Empréstimo Pessoal,383,7235.87,1809.21,1059.56,115,0.079,29,0.25,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,529.78
+CLI-000754,Trafego Pago,Cheque Especial,575,5726.52,5986.11,3485.31,0,0.079,16,1.045,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,34.85
+CLI-000755,Parcerias & Afiliados,Cheque Especial,542,3196.63,2680.6,991.77,0,0.079,31,0.839,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.92
+CLI-000756,Organico,Cheque Especial,701,3840.57,2237.82,1380.71,0,0.045,45,0.583,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.9
+CLI-000757,Trafego Pago,Cartão de Crédito,735,5751.1,5583.2,3390.47,115,0.045,31,0.971,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1695.24
+CLI-000758,Member-get-Member,Cartão de Crédito,759,4012.34,2770.43,1361.99,0,0.029,44,0.69,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000759,Organico,Empréstimo Pessoal,674,2615.31,1691.47,855.57,0,0.045,44,0.647,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.28
+CLI-000760,Trafego Pago,Cartão de Crédito,576,4334.93,2303.71,1654.08,0,0.079,6,0.531,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.54
+CLI-000761,Parcerias & Afiliados,Cartão de Crédito,797,3313.15,3177.03,1747.99,45,0.029,46,0.959,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,174.8
+CLI-000762,Organico,Cartão de Crédito,797,9243.94,8096.42,7068.65,0,0.029,39,0.876,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000763,Organico,Cartão de Crédito,710,5060.37,2433.69,1022.57,0,0.045,21,0.481,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.11
+CLI-000764,Organico,Cartão de Crédito,729,3634.44,2017.97,1440.66,0,0.045,29,0.555,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.2
+CLI-000765,Member-get-Member,Empréstimo Pessoal,531,3357.42,1575.09,710.09,0,0.079,30,0.469,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.1
+CLI-000766,Organico,Cartão de Crédito,355,1942.01,631.37,431.09,0,0.079,37,0.325,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,4.31
+CLI-000767,Organico,Empréstimo Pessoal,773,3560.81,3345.95,2335.82,0,0.029,38,0.94,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000768,Organico,Empréstimo Pessoal,781,7165.85,8004.9,6040.88,0,0.029,5,1.117,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000769,Organico,Cartão de Crédito,527,11490.4,4991.24,3090.96,0,0.079,1,0.434,Baixo (<550),Acima de R$ 10.000,Em Dia (D0),0,B,0.01,30.91
+CLI-000770,Trafego Pago,Cartão de Crédito,571,5872.42,3208.6,2152.87,0,0.079,12,0.546,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,21.53
+CLI-000771,Organico,Cartão de Crédito,779,4781.31,5527.01,2564.53,0,0.029,25,1.156,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000772,Trafego Pago,Cheque Especial,631,3928.09,2158.44,1385.07,0,0.045,40,0.549,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.93
+CLI-000773,Trafego Pago,Empréstimo Pessoal,541,3114.01,2597.39,1519.5,0,0.079,31,0.834,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.2
+CLI-000774,Parcerias & Afiliados,Cartão de Crédito,618,10799.56,11313.73,8707.75,45,0.045,7,1.048,Médio (550-699),Acima de R$ 10.000,Alerta (D16-D60),0,D,0.1,870.78
+CLI-000775,Organico,Cartão de Crédito,445,3799.52,1662.92,1037.56,0,0.079,34,0.438,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.38
+CLI-000776,Member-get-Member,Cartão de Crédito,738,11388.32,4577.59,3849.69,0,0.045,23,0.402,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,19.25
+CLI-000777,Trafego Pago,Cartão de Crédito,514,7700.27,4767.77,2948.27,0,0.079,18,0.619,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,29.48
+CLI-000778,Organico,Cheque Especial,690,2869.32,1759.57,877.21,0,0.045,37,0.613,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.39
+CLI-000779,Parcerias & Afiliados,Empréstimo Pessoal,767,3984.24,3045.64,1591.12,75,0.029,14,0.764,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,477.34
+CLI-000780,Member-get-Member,Cartão de Crédito,720,3863.22,1986.88,752.09,0,0.045,30,0.514,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.76
+CLI-000781,Organico,Empréstimo Pessoal,454,3987.88,1691.87,1167.64,0,0.079,9,0.424,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,11.68
+CLI-000782,Member-get-Member,Cartão de Crédito,378,3828.69,1548.91,1352.9,0,0.079,18,0.405,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.53
+CLI-000783,Trafego Pago,Empréstimo Pessoal,697,17232.21,10952.23,9140.08,0,0.045,27,0.636,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,45.7
+CLI-000784,Trafego Pago,Cartão de Crédito,803,3655.84,2502.71,1566.21,0,0.029,30,0.685,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000785,Member-get-Member,Cartão de Crédito,705,5143.52,3544.61,1678.57,0,0.045,44,0.689,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.39
+CLI-000786,Trafego Pago,Cheque Especial,668,5854.24,4452.45,3980.47,0,0.045,14,0.761,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.9
+CLI-000787,Parcerias & Afiliados,Cartão de Crédito,729,4800.88,3334.52,1286.36,20,0.045,43,0.695,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,38.59
+CLI-000788,Trafego Pago,Empréstimo Pessoal,706,4932.19,3157.99,1899.56,0,0.045,39,0.64,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.5
+CLI-000789,Parcerias & Afiliados,Cheque Especial,797,3670.5,3276.73,2915.2,75,0.029,17,0.893,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,874.56
+CLI-000790,Trafego Pago,Cartão de Crédito,473,4343.26,4559.26,2725.08,75,0.079,7,1.05,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,817.52
+CLI-000791,Organico,Cartão de Crédito,757,5841.7,4527.91,1921.02,115,0.029,13,0.775,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,960.51
+CLI-000792,Trafego Pago,Empréstimo Pessoal,663,5227.0,2816.61,1457.73,0,0.045,31,0.539,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.29
+CLI-000793,Trafego Pago,Cartão de Crédito,683,5786.51,4596.13,3346.07,0,0.045,38,0.794,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.73
+CLI-000794,Organico,Cartão de Crédito,843,8590.47,5538.66,2469.04,0,0.029,29,0.645,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000795,Organico,Cartão de Crédito,479,6188.2,1931.63,1473.08,0,0.079,35,0.312,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,14.73
+CLI-000796,Trafego Pago,Empréstimo Pessoal,851,5227.67,5468.15,3423.29,45,0.029,5,1.046,Excelente (>=850),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,342.33
+CLI-000797,Organico,Cartão de Crédito,637,3157.33,1883.74,1056.15,0,0.045,24,0.597,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.28
+CLI-000798,Organico,Cartão de Crédito,654,3778.08,1389.33,697.14,0,0.045,42,0.368,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.49
+CLI-000799,Parcerias & Afiliados,Empréstimo Pessoal,493,3874.27,3732.38,3242.31,180,0.079,19,0.963,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,2269.62
+CLI-000800,Parcerias & Afiliados,Cartão de Crédito,756,5314.77,4140.94,2484.17,240,0.029,43,0.779,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,2484.17
+CLI-000801,Parcerias & Afiliados,Empréstimo Pessoal,686,4006.4,2991.81,2439.05,0,0.045,6,0.747,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.2
+CLI-000802,Trafego Pago,Cartão de Crédito,696,3521.74,2934.35,1841.08,0,0.045,47,0.833,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.21
+CLI-000803,Member-get-Member,Cheque Especial,521,2853.24,1052.52,429.3,0,0.079,37,0.369,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,4.29
+CLI-000804,Trafego Pago,Empréstimo Pessoal,731,3029.63,2772.13,1739.56,240,0.045,30,0.915,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,1739.56
+CLI-000805,Organico,Cartão de Crédito,674,4304.6,2850.97,1909.7,20,0.045,30,0.662,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,57.29
+CLI-000806,Organico,Empréstimo Pessoal,762,3233.34,2398.41,1531.24,0,0.029,45,0.742,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000807,Parcerias & Afiliados,Cartão de Crédito,749,3591.87,4593.25,3969.63,20,0.045,18,1.279,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,119.09
+CLI-000808,Organico,Cartão de Crédito,493,3632.81,1351.07,1248.17,115,0.079,8,0.372,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,624.08
+CLI-000809,Trafego Pago,Cartão de Crédito,459,2577.24,1703.27,1440.41,0,0.079,44,0.661,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.4
+CLI-000810,Member-get-Member,Empréstimo Pessoal,750,5548.37,6093.46,4369.94,0,0.029,5,1.098,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000811,Organico,Cartão de Crédito,669,6151.35,2229.47,1540.82,20,0.045,32,0.362,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,46.22
+CLI-000812,Organico,Cartão de Crédito,574,3638.53,1986.01,1501.64,0,0.079,13,0.546,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.02
+CLI-000813,Member-get-Member,Cartão de Crédito,527,3661.55,1544.43,820.61,0,0.079,44,0.422,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.21
+CLI-000814,Trafego Pago,Cartão de Crédito,711,5783.65,3886.55,3348.12,0,0.045,46,0.672,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.74
+CLI-000815,Organico,Cartão de Crédito,491,3240.34,1479.4,1316.39,0,0.079,23,0.457,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.16
+CLI-000816,Member-get-Member,Cartão de Crédito,830,4013.16,2961.59,1535.13,0,0.029,26,0.738,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000817,Member-get-Member,Cartão de Crédito,785,7718.94,8450.12,7763.76,45,0.029,22,1.095,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,776.38
+CLI-000818,Trafego Pago,Cartão de Crédito,739,6695.41,3791.18,3354.06,0,0.045,20,0.566,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.77
+CLI-000819,Trafego Pago,Cartão de Crédito,486,5364.95,3267.05,2017.16,0,0.079,45,0.609,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,20.17
+CLI-000820,Organico,Cartão de Crédito,729,6782.22,3278.15,3024.65,0,0.045,14,0.483,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.12
+CLI-000821,Organico,Empréstimo Pessoal,568,2424.75,1573.47,670.1,0,0.079,46,0.649,Médio (550-699),Até R$ 2.500,Em Dia (D0),0,B,0.01,6.7
+CLI-000822,Trafego Pago,Cartão de Crédito,417,7319.26,4398.2,1616.92,0,0.079,31,0.601,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,16.17
+CLI-000823,Trafego Pago,Cartão de Crédito,526,5013.32,4936.14,2809.43,20,0.079,46,0.985,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,84.28
+CLI-000824,Parcerias & Afiliados,Cartão de Crédito,688,6917.48,5656.92,3995.06,0,0.045,29,0.818,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.98
+CLI-000825,Parcerias & Afiliados,Cartão de Crédito,589,5160.87,4984.98,2848.46,45,0.079,39,0.966,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,284.85
+CLI-000826,Organico,Cartão de Crédito,693,4794.76,2270.11,2141.85,0,0.045,24,0.473,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.71
+CLI-000827,Trafego Pago,Empréstimo Pessoal,715,4349.59,2553.28,1303.37,0,0.045,22,0.587,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.52
+CLI-000828,Organico,Cartão de Crédito,950,6022.98,6967.77,3673.16,0,0.029,13,1.157,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000829,Member-get-Member,Cartão de Crédito,714,4296.26,2162.58,1621.81,0,0.045,10,0.503,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.11
+CLI-000830,Organico,Cartão de Crédito,582,6259.61,3703.29,1305.17,0,0.079,2,0.592,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,13.05
+CLI-000831,Trafego Pago,Cartão de Crédito,517,2538.19,2099.12,1696.85,0,0.079,19,0.827,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.97
+CLI-000832,Trafego Pago,Cartão de Crédito,458,3358.06,2647.5,1556.22,0,0.079,47,0.788,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.56
+CLI-000833,Trafego Pago,Cartão de Crédito,535,10516.31,8925.23,8621.6,0,0.079,45,0.849,Baixo (<550),Acima de R$ 10.000,Em Dia (D0),0,B,0.01,86.22
+CLI-000834,Parcerias & Afiliados,Cartão de Crédito,477,3305.06,4172.3,3277.73,75,0.079,33,1.262,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,983.32
+CLI-000835,Parcerias & Afiliados,Cartão de Crédito,695,4351.73,4917.64,1882.94,0,0.045,18,1.13,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.41
+CLI-000836,Trafego Pago,Empréstimo Pessoal,573,3267.1,2628.55,1073.38,0,0.079,25,0.805,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.73
+CLI-000837,Parcerias & Afiliados,Cheque Especial,508,4855.72,5312.39,2154.42,0,0.079,36,1.094,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,21.54
+CLI-000838,Member-get-Member,Cartão de Crédito,772,3918.34,3745.17,3558.48,20,0.029,1,0.956,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,106.75
+CLI-000839,Trafego Pago,Cartão de Crédito,875,4879.16,3671.02,2866.89,0,0.029,44,0.752,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000840,Trafego Pago,Empréstimo Pessoal,520,6054.64,5164.61,3198.92,0,0.079,41,0.853,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,31.99
+CLI-000841,Organico,Cartão de Crédito,371,2957.27,1045.91,498.17,20,0.079,46,0.354,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,14.95
+CLI-000842,Parcerias & Afiliados,Empréstimo Pessoal,681,6302.15,7366.04,6632.33,0,0.045,5,1.169,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,33.16
+CLI-000843,Trafego Pago,Cartão de Crédito,947,7052.99,7290.53,3477.44,0,0.029,45,1.034,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000844,Trafego Pago,Cheque Especial,746,7190.31,7398.32,5883.2,0,0.045,29,1.029,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,29.42
+CLI-000845,Organico,Cheque Especial,862,5375.52,5823.5,4838.71,0,0.029,27,1.083,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000846,Member-get-Member,Cartão de Crédito,616,19264.31,10799.87,5784.77,0,0.045,9,0.561,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,28.92
+CLI-000847,Trafego Pago,Cartão de Crédito,559,6721.57,6173.09,4124.22,0,0.079,24,0.918,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,41.24
+CLI-000848,Parcerias & Afiliados,Cartão de Crédito,717,5356.66,4196.42,2058.27,180,0.045,18,0.783,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,1440.79
+CLI-000849,Organico,Cartão de Crédito,475,3028.83,1097.53,646.14,115,0.079,47,0.362,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,323.07
+CLI-000850,Member-get-Member,Cartão de Crédito,687,4543.5,1999.4,1915.49,0,0.045,16,0.44,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.58
+CLI-000851,Organico,Cheque Especial,776,8472.07,5058.5,3979.41,0,0.029,11,0.597,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000852,Organico,Cartão de Crédito,649,9255.56,6371.14,5628.05,0,0.045,45,0.688,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,28.14
+CLI-000853,Member-get-Member,Cartão de Crédito,673,8404.1,5482.39,3786.02,0,0.045,9,0.652,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.93
+CLI-000854,Member-get-Member,Empréstimo Pessoal,562,5996.01,3176.65,1590.22,0,0.079,43,0.53,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,15.9
+CLI-000855,Organico,Cartão de Crédito,794,3479.26,2596.3,2074.74,0,0.029,46,0.746,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000856,Trafego Pago,Cartão de Crédito,604,5406.91,4805.73,3197.53,20,0.045,15,0.889,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,95.93
+CLI-000857,Parcerias & Afiliados,Cheque Especial,438,2601.02,2481.74,1145.11,20,0.079,33,0.954,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,34.35
+CLI-000858,Member-get-Member,Cartão de Crédito,840,3415.39,3664.69,2234.84,0,0.029,38,1.073,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000859,Trafego Pago,Cartão de Crédito,643,5007.52,5256.63,3942.21,75,0.045,26,1.05,Médio (550-699),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1182.66
+CLI-000860,Trafego Pago,Cartão de Crédito,489,5197.42,3681.17,2993.74,0,0.079,33,0.708,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,29.94
+CLI-000861,Parcerias & Afiliados,Cheque Especial,658,6544.35,5415.63,2725.3,180,0.045,7,0.828,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,1907.71
+CLI-000862,Parcerias & Afiliados,Cartão de Crédito,849,6040.85,5091.28,4591.72,0,0.029,25,0.843,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000863,Parcerias & Afiliados,Cartão de Crédito,428,5063.3,3681.4,2168.78,0,0.079,25,0.727,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,21.69
+CLI-000864,Trafego Pago,Cartão de Crédito,613,3266.94,2390.99,1245.27,0,0.045,27,0.732,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.23
+CLI-000865,Organico,Cartão de Crédito,664,4473.72,1593.09,753.41,0,0.045,45,0.356,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.77
+CLI-000866,Member-get-Member,Cheque Especial,643,2908.76,1134.53,971.87,0,0.045,39,0.39,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.86
+CLI-000867,Member-get-Member,Cartão de Crédito,631,2567.94,1142.97,655.06,0,0.045,29,0.445,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.28
+CLI-000868,Parcerias & Afiliados,Cheque Especial,381,5432.39,4190.05,2742.56,0,0.079,19,0.771,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,27.43
+CLI-000869,Organico,Cartão de Crédito,676,3659.99,2218.89,1088.09,0,0.045,20,0.606,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.44
+CLI-000870,Organico,Cartão de Crédito,540,6166.84,1670.43,1306.67,0,0.079,1,0.271,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,13.07
+CLI-000871,Parcerias & Afiliados,Empréstimo Pessoal,837,7576.51,9401.59,7916.62,0,0.029,26,1.241,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000872,Organico,Cartão de Crédito,735,3957.93,1691.58,953.78,0,0.045,12,0.427,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.77
+CLI-000873,Member-get-Member,Cartão de Crédito,742,5979.38,2320.04,2193.37,0,0.045,42,0.388,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.97
+CLI-000874,Trafego Pago,Empréstimo Pessoal,726,3887.2,2061.41,761.25,0,0.045,37,0.53,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.81
+CLI-000875,Parcerias & Afiliados,Cartão de Crédito,477,2272.55,2592.1,1124.33,75,0.079,43,1.141,Baixo (<550),Até R$ 2.500,Crítico (D61-D90),0,E,0.3,337.3
+CLI-000876,Member-get-Member,Cartão de Crédito,431,4267.64,1313.88,947.22,0,0.079,47,0.308,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.47
+CLI-000877,Trafego Pago,Cheque Especial,740,4150.82,3289.47,2604.89,180,0.045,19,0.792,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1823.42
+CLI-000878,Trafego Pago,Cartão de Crédito,702,4095.1,2389.89,1213.9,0,0.045,21,0.584,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.07
+CLI-000879,Trafego Pago,Cartão de Crédito,761,10737.17,11191.14,7823.33,0,0.029,29,1.042,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000880,Trafego Pago,Cartão de Crédito,762,3192.91,1886.46,1038.65,0,0.029,21,0.591,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000881,Trafego Pago,Cartão de Crédito,689,5402.17,4004.42,2799.39,0,0.045,14,0.741,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.0
+CLI-000882,Trafego Pago,Cartão de Crédito,606,3239.78,3149.44,2410.51,45,0.045,34,0.972,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,241.05
+CLI-000883,Member-get-Member,Empréstimo Pessoal,670,6587.53,2870.26,2763.68,0,0.045,22,0.436,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.82
+CLI-000884,Trafego Pago,Cartão de Crédito,545,4875.19,3242.78,2065.94,0,0.079,45,0.665,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.66
+CLI-000885,Organico,Empréstimo Pessoal,644,5282.54,3343.71,2535.79,0,0.045,11,0.633,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.68
+CLI-000886,Trafego Pago,Cartão de Crédito,482,2977.79,1990.66,1421.66,0,0.079,21,0.669,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.22
+CLI-000887,Trafego Pago,Cartão de Crédito,497,3199.03,1684.31,926.47,0,0.079,25,0.527,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.26
+CLI-000888,Organico,Cartão de Crédito,625,6526.6,3261.8,1661.66,0,0.045,43,0.5,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.31
+CLI-000889,Organico,Empréstimo Pessoal,699,9642.14,3417.05,3322.6,0,0.045,28,0.354,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.61
+CLI-000890,Parcerias & Afiliados,Cartão de Crédito,615,5419.75,6883.15,3306.09,0,0.045,4,1.27,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.53
+CLI-000891,Trafego Pago,Cartão de Crédito,669,3492.18,3010.09,2552.18,0,0.045,16,0.862,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.76
+CLI-000892,Member-get-Member,Empréstimo Pessoal,788,5561.83,5238.65,2317.32,180,0.029,42,0.942,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,1622.12
+CLI-000893,Organico,Cartão de Crédito,777,13271.37,9488.31,8129.03,0,0.029,13,0.715,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000894,Organico,Cartão de Crédito,488,4373.7,1821.59,850.7,0,0.079,17,0.416,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.51
+CLI-000895,Parcerias & Afiliados,Cheque Especial,418,7705.92,8594.99,8245.25,45,0.079,8,1.115,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,824.53
+CLI-000896,Member-get-Member,Cartão de Crédito,362,2888.9,750.58,587.08,0,0.079,34,0.26,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,5.87
+CLI-000897,Organico,Cartão de Crédito,778,4857.75,5436.33,2211.36,0,0.029,7,1.119,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000898,Organico,Cartão de Crédito,685,5903.78,3263.58,2567.46,0,0.045,18,0.553,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.84
+CLI-000899,Organico,Cartão de Crédito,748,5579.05,3500.09,2556.05,0,0.045,34,0.627,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.78
+CLI-000900,Trafego Pago,Cartão de Crédito,656,3595.67,2384.04,1341.39,0,0.045,43,0.663,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.71
+CLI-000901,Trafego Pago,Empréstimo Pessoal,747,3777.32,2225.13,1144.3,0,0.045,11,0.589,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.72
+CLI-000902,Organico,Cartão de Crédito,454,6268.57,2614.62,2099.07,115,0.079,16,0.417,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1049.54
+CLI-000903,Organico,Empréstimo Pessoal,718,7535.79,4731.41,3865.83,0,0.045,6,0.628,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,19.33
+CLI-000904,Trafego Pago,Cheque Especial,430,7922.77,5765.14,3206.22,0,0.079,21,0.728,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,32.06
+CLI-000905,Member-get-Member,Cartão de Crédito,717,9832.32,3522.84,3177.68,0,0.045,47,0.358,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.89
+CLI-000906,Parcerias & Afiliados,Empréstimo Pessoal,644,4820.05,5828.11,3026.89,20,0.045,15,1.209,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,90.81
+CLI-000907,Trafego Pago,Empréstimo Pessoal,851,4639.51,2937.73,1157.51,0,0.029,13,0.633,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000908,Organico,Cheque Especial,731,8094.45,3793.55,2761.39,0,0.045,19,0.469,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.81
+CLI-000909,Organico,Cartão de Crédito,800,6412.46,6212.37,2593.38,0,0.029,43,0.969,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000910,Trafego Pago,Cartão de Crédito,639,3334.04,1925.33,1009.45,0,0.045,26,0.577,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.05
+CLI-000911,Parcerias & Afiliados,Cartão de Crédito,663,3345.84,2385.17,1596.94,45,0.045,29,0.713,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,159.69
+CLI-000912,Member-get-Member,Cartão de Crédito,738,5752.14,2065.0,1095.29,0,0.045,37,0.359,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.48
+CLI-000913,Member-get-Member,Cartão de Crédito,467,3871.53,1817.98,882.53,240,0.079,34,0.47,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,882.53
+CLI-000914,Member-get-Member,Cartão de Crédito,560,4337.94,1991.04,1578.91,0,0.079,29,0.459,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,15.79
+CLI-000915,Member-get-Member,Cartão de Crédito,857,7519.54,7430.0,5160.95,0,0.029,27,0.988,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000916,Member-get-Member,Cheque Especial,610,6050.44,4212.51,3703.01,0,0.045,26,0.696,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.52
+CLI-000917,Organico,Cartão de Crédito,698,7939.58,4639.16,3322.48,0,0.045,9,0.584,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.61
+CLI-000918,Organico,Cartão de Crédito,806,3045.35,2763.45,1808.88,0,0.029,20,0.907,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000919,Trafego Pago,Cartão de Crédito,365,4339.25,3464.82,1782.97,0,0.079,40,0.798,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.83
+CLI-000920,Trafego Pago,Cartão de Crédito,628,5938.08,4292.53,3644.36,0,0.045,2,0.723,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.22
+CLI-000921,Organico,Cartão de Crédito,751,3164.9,3012.57,1428.04,0,0.029,39,0.952,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000922,Parcerias & Afiliados,Cartão de Crédito,469,3251.84,4235.83,2128.94,240,0.079,27,1.303,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,2128.94
+CLI-000923,Trafego Pago,Cartão de Crédito,547,3245.07,3046.22,2681.29,20,0.079,17,0.939,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,80.44
+CLI-000924,Trafego Pago,Cartão de Crédito,697,4759.25,3558.58,2907.19,0,0.045,6,0.748,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.54
+CLI-000925,Organico,Cartão de Crédito,600,8797.74,4102.88,3020.17,0,0.045,36,0.466,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.1
+CLI-000926,Organico,Cartão de Crédito,744,10927.25,7203.64,2697.91,0,0.045,1,0.659,Alto (700-849),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,13.49
+CLI-000927,Organico,Cartão de Crédito,495,3142.32,874.41,376.15,75,0.079,26,0.278,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,112.84
+CLI-000928,Member-get-Member,Cartão de Crédito,772,5912.27,6506.47,4326.63,0,0.029,8,1.101,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000929,Trafego Pago,Cartão de Crédito,729,5876.01,3871.79,3175.62,0,0.045,43,0.659,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,15.88
+CLI-000930,Parcerias & Afiliados,Cartão de Crédito,410,4714.31,5378.53,3455.08,115,0.079,9,1.141,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1727.54
+CLI-000931,Trafego Pago,Cartão de Crédito,719,5509.92,5224.87,1885.63,0,0.045,38,0.948,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.43
+CLI-000932,Trafego Pago,Empréstimo Pessoal,569,4945.47,3834.83,1787.38,0,0.079,27,0.775,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.87
+CLI-000933,Trafego Pago,Cheque Especial,755,9428.9,5902.01,4254.89,0,0.029,2,0.626,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000934,Parcerias & Afiliados,Cheque Especial,653,7098.8,8708.6,6856.77,45,0.045,34,1.227,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,685.68
+CLI-000935,Parcerias & Afiliados,Cartão de Crédito,760,3563.89,3240.98,1202.6,0,0.029,42,0.909,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000936,Organico,Cartão de Crédito,761,6520.17,5123.58,1933.12,0,0.029,11,0.786,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000937,Member-get-Member,Cartão de Crédito,478,6064.79,2243.69,1154.66,0,0.079,46,0.37,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,11.55
+CLI-000938,Organico,Empréstimo Pessoal,701,5297.28,2660.72,1071.22,0,0.045,38,0.502,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,5.36
+CLI-000939,Member-get-Member,Empréstimo Pessoal,712,7334.05,4320.26,2987.14,0,0.045,35,0.589,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.94
+CLI-000940,Organico,Empréstimo Pessoal,729,5128.32,2041.17,873.48,0,0.045,16,0.398,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,4.37
+CLI-000941,Organico,Empréstimo Pessoal,763,5235.93,4472.72,3392.01,0,0.029,6,0.854,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000942,Parcerias & Afiliados,Cartão de Crédito,805,5199.01,6540.26,5491.54,0,0.029,21,1.258,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000943,Organico,Empréstimo Pessoal,572,2412.37,874.78,841.04,20,0.079,38,0.363,Médio (550-699),Até R$ 2.500,Alerta (D16-D60),0,C,0.03,25.23
+CLI-000944,Trafego Pago,Empréstimo Pessoal,695,4589.51,3511.45,3327.09,0,0.045,28,0.765,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.64
+CLI-000945,Trafego Pago,Cartão de Crédito,471,3241.63,2825.99,1475.79,0,0.079,31,0.872,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.76
+CLI-000946,Organico,Cheque Especial,695,3289.74,2173.53,801.01,0,0.045,37,0.661,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.01
+CLI-000947,Parcerias & Afiliados,Cartão de Crédito,562,7964.76,8441.59,4706.44,0,0.079,16,1.06,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,47.06
+CLI-000948,Member-get-Member,Cheque Especial,664,5593.62,3571.92,2844.47,0,0.045,2,0.639,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.22
+CLI-000949,Member-get-Member,Empréstimo Pessoal,567,4349.95,1861.53,721.67,0,0.079,42,0.428,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.22
+CLI-000950,Trafego Pago,Cartão de Crédito,365,3097.47,2199.9,1268.5,20,0.079,29,0.71,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,38.06
+CLI-000951,Trafego Pago,Empréstimo Pessoal,681,5210.82,5313.05,2857.16,0,0.045,27,1.02,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.29
+CLI-000952,Organico,Cartão de Crédito,783,7099.98,7967.28,3889.53,0,0.029,27,1.122,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000953,Organico,Empréstimo Pessoal,651,3519.08,1918.9,1525.26,0,0.045,41,0.545,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.63
+CLI-000954,Organico,Empréstimo Pessoal,480,4173.05,1508.54,1154.38,75,0.079,37,0.361,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,346.31
+CLI-000955,Member-get-Member,Cartão de Crédito,523,6112.62,2173.11,1493.71,0,0.079,32,0.356,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,14.94
+CLI-000956,Member-get-Member,Empréstimo Pessoal,866,3192.82,2011.41,1858.12,0,0.029,37,0.63,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000957,Parcerias & Afiliados,Cartão de Crédito,484,4098.05,5157.11,2140.08,0,0.079,14,1.258,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,21.4
+CLI-000958,Trafego Pago,Cartão de Crédito,711,4131.54,3943.67,1752.19,0,0.045,34,0.955,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.76
+CLI-000959,Trafego Pago,Cartão de Crédito,861,4921.92,3762.96,2226.07,0,0.029,46,0.765,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000960,Trafego Pago,Cartão de Crédito,554,3647.23,2449.87,1869.75,0,0.079,12,0.672,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,18.7
+CLI-000961,Trafego Pago,Cartão de Crédito,677,4907.86,3460.2,2484.32,0,0.045,27,0.705,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.42
+CLI-000962,Trafego Pago,Cartão de Crédito,659,10234.42,6034.82,2393.69,0,0.045,33,0.59,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,11.97
+CLI-000963,Organico,Cartão de Crédito,394,3479.5,1467.79,1399.99,0,0.079,25,0.422,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.0
+CLI-000964,Organico,Cartão de Crédito,668,5169.73,2816.65,1527.16,0,0.045,46,0.545,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,7.64
+CLI-000965,Member-get-Member,Empréstimo Pessoal,423,9986.95,3019.61,1739.76,45,0.079,19,0.302,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,173.98
+CLI-000966,Trafego Pago,Cartão de Crédito,738,4047.82,3449.06,2562.26,0,0.045,11,0.852,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,12.81
+CLI-000967,Member-get-Member,Empréstimo Pessoal,447,9204.97,4463.59,4220.12,0,0.079,7,0.485,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,42.2
+CLI-000968,Organico,Cartão de Crédito,726,4804.7,1887.47,1448.62,0,0.045,40,0.393,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.24
+CLI-000969,Trafego Pago,Cartão de Crédito,431,9020.47,6907.02,6572.08,0,0.079,33,0.766,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,65.72
+CLI-000970,Organico,Cartão de Crédito,931,6831.0,6072.93,2843.24,0,0.029,28,0.889,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000971,Organico,Cartão de Crédito,358,4424.49,1264.81,935.77,0,0.079,21,0.286,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.36
+CLI-000972,Organico,Cartão de Crédito,818,4920.27,4483.79,3910.73,75,0.029,20,0.911,Alto (700-849),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,1173.22
+CLI-000973,Organico,Cartão de Crédito,787,4082.43,3900.99,2616.34,0,0.029,44,0.956,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000974,Member-get-Member,Cartão de Crédito,661,4760.35,1928.28,1114.87,0,0.045,32,0.405,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.57
+CLI-000975,Trafego Pago,Cartão de Crédito,712,6663.16,4039.41,3919.83,240,0.045,46,0.606,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,3919.83
+CLI-000976,Trafego Pago,Cartão de Crédito,778,4904.54,4779.88,2097.52,0,0.029,38,0.975,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000977,Trafego Pago,Cartão de Crédito,684,4214.53,2901.61,1766.75,0,0.045,37,0.688,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.83
+CLI-000978,Trafego Pago,Empréstimo Pessoal,463,3754.39,3213.48,2892.86,0,0.079,27,0.856,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,28.93
+CLI-000979,Trafego Pago,Cartão de Crédito,744,7005.42,5983.02,5488.24,0,0.045,12,0.854,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,27.44
+CLI-000980,Organico,Cheque Especial,717,7640.41,4918.21,4759.06,0,0.045,31,0.644,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,23.8
+CLI-000981,Member-get-Member,Empréstimo Pessoal,604,3575.38,2177.27,1975.77,0,0.045,34,0.609,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.88
+CLI-000982,Parcerias & Afiliados,Cheque Especial,738,3908.74,4784.23,1828.07,0,0.045,25,1.224,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.14
+CLI-000983,Parcerias & Afiliados,Empréstimo Pessoal,519,4970.07,5371.49,5026.39,0,0.079,1,1.081,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,50.26
+CLI-000984,Trafego Pago,Cartão de Crédito,776,8845.98,6731.48,4171.8,0,0.029,46,0.761,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-000985,Organico,Cartão de Crédito,438,6693.73,2285.4,1738.09,0,0.079,39,0.341,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,17.38
+CLI-000986,Member-get-Member,Cartão de Crédito,609,3019.89,1457.58,872.21,0,0.045,17,0.483,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.36
+CLI-000987,Trafego Pago,Empréstimo Pessoal,733,4410.47,3284.28,2833.06,0,0.045,24,0.745,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,14.17
+CLI-000988,Organico,Cartão de Crédito,552,3166.78,1251.7,892.25,0,0.079,6,0.395,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.92
+CLI-000989,Trafego Pago,Cartão de Crédito,375,3510.6,2624.45,2316.58,180,0.079,45,0.748,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1621.61
+CLI-000990,Parcerias & Afiliados,Cheque Especial,685,8916.74,8238.9,3889.39,240,0.045,11,0.924,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,3889.39
+CLI-000991,Trafego Pago,Cartão de Crédito,551,2740.67,1488.6,694.49,0,0.079,18,0.543,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.94
+CLI-000992,Parcerias & Afiliados,Cartão de Crédito,621,2776.19,2354.1,1477.05,115,0.045,21,0.848,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,738.52
+CLI-000993,Parcerias & Afiliados,Empréstimo Pessoal,793,3872.43,4511.45,1592.51,45,0.029,13,1.165,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,159.25
+CLI-000994,Organico,Cartão de Crédito,721,5293.77,2923.65,2299.44,0,0.045,30,0.552,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.5
+CLI-000995,Member-get-Member,Cartão de Crédito,652,5824.02,3681.7,1975.28,0,0.045,47,0.632,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.88
+CLI-000996,Trafego Pago,Empréstimo Pessoal,430,4866.8,3941.68,2763.51,0,0.079,41,0.81,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,27.64
+CLI-000997,Parcerias & Afiliados,Cartão de Crédito,438,6785.92,8366.81,3297.38,75,0.079,25,1.233,Baixo (<550),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,989.21
+CLI-000998,Organico,Cartão de Crédito,800,3130.37,3345.3,1530.49,115,0.029,7,1.069,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,765.24
+CLI-000999,Member-get-Member,Cartão de Crédito,626,7295.65,2804.44,2082.02,0,0.045,41,0.384,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,10.41
+CLI-001000,Trafego Pago,Empréstimo Pessoal,694,4245.78,4406.82,2391.0,0,0.045,13,1.038,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.96
+CLI-001001,Organico,Cartão de Crédito,776,6397.4,3862.59,1874.42,0,0.029,43,0.604,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001002,Trafego Pago,Cheque Especial,431,2517.09,2110.18,1042.79,0,0.079,19,0.838,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.43
+CLI-001003,Organico,Empréstimo Pessoal,629,4561.6,2861.85,1388.96,0,0.045,25,0.627,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.94
+CLI-001004,Organico,Cartão de Crédito,409,4417.13,1441.37,1070.07,0,0.079,21,0.326,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.7
+CLI-001005,Parcerias & Afiliados,Cartão de Crédito,663,7286.36,7745.76,3529.32,0,0.045,22,1.063,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.65
+CLI-001006,Trafego Pago,Cartão de Crédito,497,2489.02,1779.93,1029.7,0,0.079,8,0.715,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,10.3
+CLI-001007,Member-get-Member,Empréstimo Pessoal,473,4214.31,1095.09,857.86,45,0.079,26,0.26,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,85.79
+CLI-001008,Trafego Pago,Cartão de Crédito,726,3456.1,1829.81,1232.58,0,0.045,19,0.529,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.16
+CLI-001009,Parcerias & Afiliados,Cartão de Crédito,563,5343.9,3890.8,2825.84,0,0.079,40,0.728,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,28.26
+CLI-001010,Trafego Pago,Cartão de Crédito,833,6653.42,3836.79,1949.36,0,0.029,23,0.577,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001011,Parcerias & Afiliados,Cheque Especial,547,7418.29,7946.78,7450.98,45,0.079,46,1.071,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,745.1
+CLI-001012,Trafego Pago,Cartão de Crédito,508,3491.05,2796.61,1708.01,0,0.079,14,0.801,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.08
+CLI-001013,Trafego Pago,Empréstimo Pessoal,555,6351.54,4853.33,2576.09,0,0.079,16,0.764,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,25.76
+CLI-001014,Member-get-Member,Cartão de Crédito,481,7503.7,3110.44,2860.75,0,0.079,2,0.415,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,28.61
+CLI-001015,Trafego Pago,Cheque Especial,693,2939.89,1569.41,1197.2,0,0.045,35,0.534,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.99
+CLI-001016,Organico,Cartão de Crédito,692,5904.67,2626.66,1935.29,0,0.045,4,0.445,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.68
+CLI-001017,Parcerias & Afiliados,Cartão de Crédito,394,6035.19,7133.39,6481.7,75,0.079,14,1.182,Baixo (<550),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1944.51
+CLI-001018,Parcerias & Afiliados,Cheque Especial,391,3563.07,4525.58,1750.86,0,0.079,43,1.27,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.51
+CLI-001019,Organico,Cheque Especial,676,3221.61,1621.82,1423.53,0,0.045,29,0.503,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.12
+CLI-001020,Trafego Pago,Cartão de Crédito,750,6882.17,3907.55,3036.38,0,0.029,27,0.568,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001021,Member-get-Member,Cartão de Crédito,502,2796.13,1232.22,710.74,0,0.079,38,0.441,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.11
+CLI-001022,Parcerias & Afiliados,Cartão de Crédito,783,4659.93,5841.87,2988.12,0,0.029,37,1.254,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001023,Member-get-Member,Cartão de Crédito,715,4703.39,2327.15,968.16,0,0.045,42,0.495,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.84
+CLI-001024,Trafego Pago,Cartão de Crédito,601,5920.96,3864.97,3644.19,0,0.045,32,0.653,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.22
+CLI-001025,Parcerias & Afiliados,Empréstimo Pessoal,762,4016.92,2788.71,1225.37,0,0.029,22,0.694,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001026,Trafego Pago,Cartão de Crédito,548,3415.67,2853.17,1464.95,0,0.079,7,0.835,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.65
+CLI-001027,Member-get-Member,Empréstimo Pessoal,572,4577.63,3059.94,2403.27,0,0.079,18,0.668,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,24.03
+CLI-001028,Trafego Pago,Cartão de Crédito,888,7404.95,6522.96,5201.38,0,0.029,34,0.881,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001029,Parcerias & Afiliados,Cartão de Crédito,651,12116.66,10613.83,4789.85,75,0.045,12,0.876,Médio (550-699),Acima de R$ 10.000,Crítico (D61-D90),0,E,0.3,1436.96
+CLI-001030,Trafego Pago,Empréstimo Pessoal,722,3106.0,2678.98,2311.7,0,0.045,32,0.863,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.56
+CLI-001031,Trafego Pago,Cartão de Crédito,803,5553.01,5341.08,3586.43,0,0.029,7,0.962,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001032,Parcerias & Afiliados,Empréstimo Pessoal,742,3494.92,3430.01,3033.94,0,0.045,3,0.981,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,15.17
+CLI-001033,Trafego Pago,Cartão de Crédito,781,7172.99,6852.84,2775.33,0,0.029,18,0.955,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001034,Member-get-Member,Cheque Especial,827,3846.49,3185.61,1200.92,0,0.029,11,0.828,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001035,Trafego Pago,Empréstimo Pessoal,700,3806.88,2695.14,2024.87,0,0.045,41,0.708,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.12
+CLI-001036,Parcerias & Afiliados,Empréstimo Pessoal,564,3565.77,3753.64,1668.55,115,0.079,18,1.053,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,834.28
+CLI-001037,Trafego Pago,Cartão de Crédito,646,4473.61,3440.03,2341.69,0,0.045,20,0.769,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.71
+CLI-001038,Trafego Pago,Cartão de Crédito,721,5363.36,5567.08,1997.96,0,0.045,19,1.038,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.99
+CLI-001039,Trafego Pago,Cartão de Crédito,818,5934.5,4724.48,3974.97,0,0.029,15,0.796,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001040,Organico,Cartão de Crédito,651,4599.02,2229.65,2043.93,0,0.045,44,0.485,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.22
+CLI-001041,Organico,Cartão de Crédito,445,2546.98,870.45,764.69,0,0.079,35,0.342,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.65
+CLI-001042,Parcerias & Afiliados,Cartão de Crédito,683,6155.82,6336.68,6043.69,75,0.045,8,1.029,Médio (550-699),R$ 5.001 - R$ 10.000,Crítico (D61-D90),0,E,0.3,1813.11
+CLI-001043,Parcerias & Afiliados,Cartão de Crédito,615,4432.88,3994.1,3670.38,0,0.045,11,0.901,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,18.35
+CLI-001044,Parcerias & Afiliados,Cartão de Crédito,801,7649.92,8764.76,5519.44,20,0.029,4,1.146,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,165.58
+CLI-001045,Organico,Cartão de Crédito,372,2949.78,997.8,599.64,0,0.079,13,0.338,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.0
+CLI-001046,Trafego Pago,Cartão de Crédito,686,2949.9,2143.62,1960.55,0,0.045,31,0.727,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.8
+CLI-001047,Organico,Cartão de Crédito,464,4085.69,1618.58,1511.71,75,0.079,44,0.396,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,453.51
+CLI-001048,Parcerias & Afiliados,Cartão de Crédito,795,8067.59,5691.39,5480.16,0,0.029,23,0.705,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001049,Member-get-Member,Cartão de Crédito,368,4176.86,1693.98,1412.85,0,0.079,4,0.406,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,14.13
+CLI-001050,Organico,Cartão de Crédito,721,4473.43,2356.34,1124.57,0,0.045,3,0.527,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.62
+CLI-001051,Parcerias & Afiliados,Cartão de Crédito,622,3401.98,3287.21,3107.47,0,0.045,20,0.966,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,15.54
+CLI-001052,Organico,Empréstimo Pessoal,892,10068.26,10299.38,9750.41,0,0.029,13,1.023,Excelente (>=850),Acima de R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001053,Organico,Cartão de Crédito,827,3759.59,3933.14,3027.19,115,0.029,28,1.046,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1513.6
+CLI-001054,Organico,Cartão de Crédito,738,3845.26,2484.77,2211.66,0,0.045,6,0.646,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.06
+CLI-001055,Trafego Pago,Cheque Especial,787,6046.14,4363.93,3070.2,0,0.029,11,0.722,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001056,Parcerias & Afiliados,Cartão de Crédito,665,2736.55,2414.95,2281.64,0,0.045,27,0.882,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.41
+CLI-001057,Member-get-Member,Cheque Especial,422,7064.07,2967.01,1214.04,0,0.079,14,0.42,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,12.14
+CLI-001058,Organico,Empréstimo Pessoal,825,6264.46,5895.95,5272.73,0,0.029,18,0.941,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001059,Trafego Pago,Cartão de Crédito,715,6675.69,5719.04,2201.64,0,0.045,11,0.857,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,11.01
+CLI-001060,Parcerias & Afiliados,Cartão de Crédito,467,5219.49,5399.16,3043.17,20,0.079,3,1.034,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,91.3
+CLI-001061,Member-get-Member,Empréstimo Pessoal,871,4905.66,5174.26,2252.12,115,0.029,17,1.055,Excelente (>=850),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1126.06
+CLI-001062,Trafego Pago,Cheque Especial,765,3573.65,2232.71,1455.4,0,0.029,16,0.625,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001063,Organico,Cartão de Crédito,672,4439.92,2417.53,1199.86,0,0.045,43,0.544,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,6.0
+CLI-001064,Trafego Pago,Cartão de Crédito,529,3065.95,1864.11,1770.54,0,0.079,42,0.608,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,17.71
+CLI-001065,Trafego Pago,Cartão de Crédito,487,5112.25,3776.97,2652.84,0,0.079,21,0.739,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,26.53
+CLI-001066,Member-get-Member,Cartão de Crédito,723,6453.35,3758.42,3441.1,0,0.045,14,0.582,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.21
+CLI-001067,Trafego Pago,Empréstimo Pessoal,669,8388.48,6575.42,3453.26,0,0.045,20,0.784,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,17.27
+CLI-001068,Parcerias & Afiliados,Cartão de Crédito,557,5049.77,4632.8,1697.3,0,0.079,29,0.917,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,16.97
+CLI-001069,Organico,Empréstimo Pessoal,467,6124.3,2828.31,2372.0,20,0.079,19,0.462,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,71.16
+CLI-001070,Trafego Pago,Empréstimo Pessoal,423,3589.01,3340.41,2647.27,180,0.079,36,0.931,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,G,0.7,1853.09
+CLI-001071,Member-get-Member,Cartão de Crédito,499,3538.97,1323.37,917.97,0,0.079,46,0.374,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.18
+CLI-001072,Trafego Pago,Cartão de Crédito,354,4753.1,4866.12,4202.7,0,0.079,19,1.024,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,42.03
+CLI-001073,Trafego Pago,Empréstimo Pessoal,439,3507.64,2622.98,2306.26,0,0.079,6,0.748,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,23.06
+CLI-001074,Member-get-Member,Empréstimo Pessoal,808,5476.64,5826.62,4197.38,0,0.029,6,1.064,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001075,Member-get-Member,Empréstimo Pessoal,827,3730.44,2592.37,2484.88,0,0.029,41,0.695,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001076,Trafego Pago,Cartão de Crédito,657,3478.06,2347.83,1886.29,45,0.045,20,0.675,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,188.63
+CLI-001077,Trafego Pago,Cartão de Crédito,725,6040.46,4243.39,3294.7,0,0.045,16,0.702,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,16.47
+CLI-001078,Trafego Pago,Cartão de Crédito,595,6342.09,3681.94,2127.04,0,0.079,30,0.581,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,21.27
+CLI-001079,Parcerias & Afiliados,Empréstimo Pessoal,694,3468.48,3463.97,1217.32,20,0.045,45,0.999,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,36.52
+CLI-001080,Trafego Pago,Cartão de Crédito,800,6310.62,3950.05,1982.11,0,0.029,20,0.626,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001081,Organico,Cartão de Crédito,401,3226.35,1291.75,1073.79,0,0.079,15,0.4,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,10.74
+CLI-001082,Member-get-Member,Cartão de Crédito,811,5035.64,3565.76,2842.69,0,0.029,41,0.708,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001083,Member-get-Member,Cartão de Crédito,470,7673.45,2112.19,1179.75,115,0.079,4,0.275,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,589.88
+CLI-001084,Parcerias & Afiliados,Empréstimo Pessoal,521,5950.15,7791.38,5797.7,0,0.079,40,1.309,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,57.98
+CLI-001085,Member-get-Member,Cartão de Crédito,553,6000.56,3482.63,1647.39,0,0.079,25,0.58,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,16.47
+CLI-001086,Parcerias & Afiliados,Cartão de Crédito,365,9429.63,12142.91,6266.78,45,0.079,1,1.288,Baixo (<550),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,626.68
+CLI-001087,Parcerias & Afiliados,Empréstimo Pessoal,669,3696.57,3662.47,3467.87,0,0.045,11,0.991,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,17.34
+CLI-001088,Parcerias & Afiliados,Empréstimo Pessoal,713,3515.78,2416.09,1474.55,0,0.045,32,0.687,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.37
+CLI-001089,Trafego Pago,Cartão de Crédito,480,3203.86,2648.13,1335.56,0,0.079,36,0.827,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,13.36
+CLI-001090,Trafego Pago,Cartão de Crédito,521,3894.08,3185.84,2092.71,0,0.079,10,0.818,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,20.93
+CLI-001091,Organico,Cheque Especial,466,1981.48,500.0,296.91,240,0.079,31,0.252,Baixo (<550),Até R$ 2.500,Inadimplente (D90+),1,H,1.0,296.91
+CLI-001092,Parcerias & Afiliados,Empréstimo Pessoal,414,3694.56,4572.85,3702.19,0,0.079,47,1.238,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,37.02
+CLI-001093,Trafego Pago,Cartão de Crédito,487,3426.92,2914.54,2786.69,0,0.079,33,0.85,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,27.87
+CLI-001094,Organico,Cartão de Crédito,724,6397.4,3906.52,2823.61,0,0.045,34,0.611,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.12
+CLI-001095,Trafego Pago,Cartão de Crédito,447,4736.06,3714.53,2683.46,20,0.079,10,0.784,Baixo (<550),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,80.5
+CLI-001096,Trafego Pago,Cartão de Crédito,507,3409.76,2897.14,1679.89,0,0.079,30,0.85,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,16.8
+CLI-001097,Organico,Empréstimo Pessoal,758,6018.59,4503.08,3177.9,0,0.029,34,0.748,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001098,Parcerias & Afiliados,Cartão de Crédito,656,6077.27,7976.71,4396.58,0,0.045,6,1.313,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,21.98
+CLI-001099,Member-get-Member,Cartão de Crédito,701,3705.85,1816.8,637.13,0,0.045,15,0.49,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.19
+CLI-001100,Organico,Empréstimo Pessoal,464,3432.96,977.6,875.58,0,0.079,42,0.285,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,8.76
+CLI-001101,Organico,Cheque Especial,716,2666.6,985.5,611.55,0,0.045,47,0.37,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,3.06
+CLI-001102,Trafego Pago,Empréstimo Pessoal,810,3661.21,3144.94,2075.71,0,0.029,9,0.859,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001103,Parcerias & Afiliados,Cartão de Crédito,707,3749.06,4944.81,1990.81,0,0.045,35,1.319,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,9.95
+CLI-001104,Parcerias & Afiliados,Cartão de Crédito,793,5087.57,6413.92,5627.44,0,0.029,24,1.261,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001105,Organico,Cartão de Crédito,659,3419.81,2037.31,931.69,0,0.045,28,0.596,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.66
+CLI-001106,Parcerias & Afiliados,Cartão de Crédito,524,3557.56,4709.31,2866.52,75,0.079,25,1.324,Baixo (<550),R$ 2.501 - R$ 5.000,Crítico (D61-D90),0,E,0.3,859.96
+CLI-001107,Organico,Cartão de Crédito,604,3029.4,1826.7,1606.34,0,0.045,41,0.603,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.03
+CLI-001108,Trafego Pago,Cartão de Crédito,622,4830.13,3396.1,2168.08,0,0.045,21,0.703,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.84
+CLI-001109,Member-get-Member,Cartão de Crédito,581,5219.91,2925.38,2739.99,0,0.079,28,0.56,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,27.4
+CLI-001110,Organico,Empréstimo Pessoal,467,4886.84,1292.78,622.95,115,0.079,32,0.265,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,311.48
+CLI-001111,Organico,Cheque Especial,664,4661.29,1993.12,1595.69,0,0.045,26,0.428,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.98
+CLI-001112,Trafego Pago,Cartão de Crédito,799,3274.68,2437.05,2354.53,0,0.029,42,0.744,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001113,Trafego Pago,Cartão de Crédito,718,3914.69,2469.99,1719.75,115,0.045,12,0.631,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,859.88
+CLI-001114,Member-get-Member,Cartão de Crédito,334,3217.68,1540.01,1210.56,0,0.079,45,0.479,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,12.11
+CLI-001115,Member-get-Member,Cartão de Crédito,757,4280.44,5082.51,3037.98,0,0.029,32,1.187,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001116,Organico,Cartão de Crédito,797,5098.96,4159.26,3424.5,0,0.029,46,0.816,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001117,Organico,Cartão de Crédito,831,8606.75,8752.99,8075.43,0,0.029,18,1.017,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001118,Parcerias & Afiliados,Empréstimo Pessoal,457,5801.95,5431.6,4306.85,115,0.079,23,0.936,Baixo (<550),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,2153.43
+CLI-001119,Organico,Cartão de Crédito,507,2999.21,837.32,786.78,0,0.079,3,0.279,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,7.87
+CLI-001120,Member-get-Member,Cheque Especial,857,6471.63,5148.0,3710.94,0,0.029,44,0.795,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001121,Parcerias & Afiliados,Cartão de Crédito,764,6149.35,5043.65,3599.13,0,0.029,39,0.82,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001122,Organico,Cartão de Crédito,680,3613.45,1679.63,910.22,0,0.045,14,0.465,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,4.55
+CLI-001123,Parcerias & Afiliados,Cartão de Crédito,700,6504.64,5255.68,4189.12,0,0.045,3,0.808,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,20.95
+CLI-001124,Organico,Cartão de Crédito,758,4624.28,3060.56,2771.74,0,0.029,33,0.662,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001125,Trafego Pago,Cartão de Crédito,772,3302.69,2110.91,1598.34,0,0.029,32,0.639,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001126,Trafego Pago,Cheque Especial,661,5481.51,5484.37,2724.72,0,0.045,25,1.001,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.62
+CLI-001127,Trafego Pago,Cartão de Crédito,875,5546.27,3159.94,2189.17,115,0.029,8,0.57,Excelente (>=850),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,F,0.5,1094.58
+CLI-001128,Parcerias & Afiliados,Cartão de Crédito,826,4695.1,4136.21,3417.5,0,0.029,44,0.881,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001129,Parcerias & Afiliados,Cartão de Crédito,775,4857.68,4937.44,4650.08,20,0.029,21,1.016,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,139.5
+CLI-001130,Member-get-Member,Cartão de Crédito,445,3119.71,1035.29,464.49,0,0.079,35,0.332,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,4.64
+CLI-001131,Member-get-Member,Cartão de Crédito,639,5767.08,3063.26,1318.19,0,0.045,41,0.531,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.59
+CLI-001132,Trafego Pago,Cartão de Crédito,677,4603.06,2521.54,1538.53,0,0.045,26,0.548,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.69
+CLI-001133,Organico,Empréstimo Pessoal,761,5169.24,5070.5,2175.93,0,0.029,5,0.981,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001134,Parcerias & Afiliados,Cartão de Crédito,683,5335.47,5547.36,5368.02,180,0.045,42,1.04,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,3757.61
+CLI-001135,Member-get-Member,Cartão de Crédito,636,3169.68,1864.84,1151.19,0,0.045,32,0.588,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,5.76
+CLI-001136,Trafego Pago,Empréstimo Pessoal,760,3722.83,3063.18,2101.88,0,0.029,43,0.823,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001137,Trafego Pago,Empréstimo Pessoal,795,2871.56,2167.74,1068.84,0,0.029,29,0.755,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001138,Trafego Pago,Cartão de Crédito,768,5986.79,4243.58,2685.97,0,0.029,43,0.709,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001139,Organico,Cartão de Crédito,793,3512.9,2563.46,2487.47,0,0.029,41,0.73,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001140,Parcerias & Afiliados,Cartão de Crédito,576,4646.43,4635.02,3049.25,20,0.079,11,0.998,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,91.48
+CLI-001141,Trafego Pago,Cartão de Crédito,430,4730.7,2548.32,906.08,0,0.079,9,0.539,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,9.06
+CLI-001142,Parcerias & Afiliados,Cartão de Crédito,644,5761.79,5089.27,2558.85,0,0.045,8,0.883,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.79
+CLI-001143,Parcerias & Afiliados,Empréstimo Pessoal,717,3329.81,3715.35,3590.61,45,0.045,38,1.116,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,359.06
+CLI-001144,Parcerias & Afiliados,Cartão de Crédito,904,5136.02,3786.77,3684.95,0,0.029,12,0.737,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001145,Trafego Pago,Empréstimo Pessoal,841,9572.53,5341.64,2577.93,0,0.029,22,0.558,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001146,Trafego Pago,Cartão de Crédito,757,9545.65,8279.84,6107.35,240,0.029,38,0.867,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,H,1.0,6107.35
+CLI-001147,Parcerias & Afiliados,Empréstimo Pessoal,833,7213.36,6704.96,2671.61,0,0.029,21,0.93,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001148,Parcerias & Afiliados,Empréstimo Pessoal,759,5486.47,6573.96,4692.42,0,0.029,3,1.198,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001149,Trafego Pago,Cartão de Crédito,734,3550.04,3610.7,1550.18,0,0.045,18,1.017,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.75
+CLI-001150,Member-get-Member,Cartão de Crédito,658,6070.96,4158.39,3600.15,0,0.045,5,0.685,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,18.0
+CLI-001151,Organico,Cartão de Crédito,715,4520.32,2255.45,2124.48,0,0.045,19,0.499,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,10.62
+CLI-001152,Member-get-Member,Empréstimo Pessoal,752,5937.37,4466.53,2050.06,0,0.029,35,0.752,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001153,Organico,Cartão de Crédito,565,3517.22,1980.25,1270.35,0,0.079,25,0.563,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,12.7
+CLI-001154,Organico,Cartão de Crédito,756,4600.5,4456.85,1846.42,0,0.029,32,0.969,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001155,Trafego Pago,Cartão de Crédito,616,4802.6,4090.52,2305.66,0,0.045,6,0.852,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.53
+CLI-001156,Organico,Empréstimo Pessoal,736,5253.36,2430.32,950.28,0,0.045,36,0.463,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,4.75
+CLI-001157,Organico,Cartão de Crédito,530,5236.0,1364.6,705.04,0,0.079,20,0.261,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,7.05
+CLI-001158,Organico,Cartão de Crédito,670,3842.75,1627.41,1584.84,0,0.045,14,0.424,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,7.92
+CLI-001159,Trafego Pago,Cheque Especial,420,2473.96,1499.39,566.92,0,0.079,31,0.606,Baixo (<550),Até R$ 2.500,Em Dia (D0),0,B,0.01,5.67
+CLI-001160,Parcerias & Afiliados,Cartão de Crédito,759,9182.93,6863.26,6116.19,0,0.029,7,0.747,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001161,Organico,Empréstimo Pessoal,639,13317.94,8978.94,3580.76,0,0.045,24,0.674,Médio (550-699),Acima de R$ 10.000,Em Dia (D0),0,A,0.005,17.9
+CLI-001162,Parcerias & Afiliados,Cartão de Crédito,674,5497.66,3706.57,2532.58,0,0.045,20,0.674,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.66
+CLI-001163,Parcerias & Afiliados,Cartão de Crédito,728,3259.14,3471.75,2203.99,0,0.045,8,1.065,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.02
+CLI-001164,Organico,Empréstimo Pessoal,699,3695.86,2519.16,2360.15,0,0.045,45,0.682,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,11.8
+CLI-001165,Organico,Empréstimo Pessoal,618,5489.25,2612.99,1242.22,0,0.045,18,0.476,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,6.21
+CLI-001166,Member-get-Member,Empréstimo Pessoal,785,8195.5,7446.62,3449.27,45,0.029,2,0.909,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,344.93
+CLI-001167,Parcerias & Afiliados,Cartão de Crédito,698,3274.83,3693.01,3034.51,45,0.045,21,1.128,Médio (550-699),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,303.45
+CLI-001168,Trafego Pago,Cartão de Crédito,404,3793.92,2623.55,2117.74,0,0.079,46,0.692,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,21.18
+CLI-001169,Parcerias & Afiliados,Cartão de Crédito,732,5150.14,5060.73,4000.43,0,0.045,32,0.983,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,20.0
+CLI-001170,Organico,Cartão de Crédito,472,5975.91,2660.42,974.94,0,0.079,30,0.445,Baixo (<550),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,9.75
+CLI-001171,Trafego Pago,Cartão de Crédito,850,4592.64,4208.29,2162.11,0,0.029,43,0.916,Excelente (>=850),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001172,Parcerias & Afiliados,Cartão de Crédito,677,2953.8,3552.3,3122.95,240,0.045,4,1.203,Médio (550-699),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,H,1.0,3122.95
+CLI-001173,Organico,Cartão de Crédito,733,6027.54,4192.57,3054.46,45,0.045,26,0.696,Alto (700-849),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,D,0.1,305.45
+CLI-001174,Parcerias & Afiliados,Cartão de Crédito,551,6911.34,6298.08,4593.71,0,0.079,16,0.911,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,45.94
+CLI-001175,Trafego Pago,Cartão de Crédito,843,4956.08,4545.83,2438.51,0,0.029,32,0.917,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001176,Parcerias & Afiliados,Cartão de Crédito,673,5407.72,5763.83,2962.08,0,0.045,41,1.066,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,14.81
+CLI-001177,Trafego Pago,Empréstimo Pessoal,780,4246.24,3715.32,3515.92,45,0.029,4,0.875,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,D,0.1,351.59
+CLI-001178,Trafego Pago,Cartão de Crédito,529,3194.62,2918.07,2359.22,115,0.079,8,0.913,Baixo (<550),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1179.61
+CLI-001179,Organico,Cartão de Crédito,773,7174.9,7469.72,3211.42,0,0.029,45,1.041,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001180,Organico,Empréstimo Pessoal,560,5089.04,3358.82,3159.83,0,0.079,24,0.66,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,B,0.01,31.6
+CLI-001181,Parcerias & Afiliados,Empréstimo Pessoal,600,5403.79,4848.81,3476.08,180,0.045,15,0.897,Médio (550-699),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,2433.26
+CLI-001182,Organico,Cartão de Crédito,679,8507.61,4923.51,2757.26,0,0.045,8,0.579,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,13.79
+CLI-001183,Organico,Cartão de Crédito,833,3751.26,2857.61,1715.13,0,0.029,17,0.762,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001184,Organico,Cartão de Crédito,799,4197.88,3982.82,3214.16,0,0.029,1,0.949,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001185,Organico,Cartão de Crédito,652,4881.47,2991.91,1756.41,0,0.045,11,0.613,Médio (550-699),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,8.78
+CLI-001186,Parcerias & Afiliados,Empréstimo Pessoal,717,3978.06,4737.93,3385.77,0,0.045,9,1.191,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,A,0.005,16.93
+CLI-001187,Trafego Pago,Cheque Especial,650,6210.82,4630.57,3693.41,20,0.045,4,0.746,Médio (550-699),R$ 5.001 - R$ 10.000,Alerta (D16-D60),0,C,0.03,110.8
+CLI-001188,Member-get-Member,Cartão de Crédito,503,3946.52,1458.78,690.13,0,0.079,46,0.37,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,6.9
+CLI-001189,Organico,Empréstimo Pessoal,787,3694.44,2932.06,2770.42,0,0.029,38,0.794,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001190,Parcerias & Afiliados,Cartão de Crédito,793,5073.27,3944.01,2265.4,0,0.029,45,0.777,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001191,Trafego Pago,Cartão de Crédito,864,5433.73,3595.89,2208.62,0,0.029,12,0.662,Excelente (>=850),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001192,Trafego Pago,Empréstimo Pessoal,838,7079.43,7106.84,5614.86,0,0.029,14,1.004,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001193,Member-get-Member,Cartão de Crédito,721,5503.02,2521.15,1849.35,0,0.045,14,0.458,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,9.25
+CLI-001194,Member-get-Member,Cartão de Crédito,716,5631.55,3892.33,2441.56,0,0.045,27,0.691,Alto (700-849),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,12.21
+CLI-001195,Member-get-Member,Cartão de Crédito,629,5127.68,2228.07,1691.86,0,0.045,9,0.435,Médio (550-699),R$ 5.001 - R$ 10.000,Em Dia (D0),0,A,0.005,8.46
+CLI-001196,Organico,Cheque Especial,757,4580.3,4695.85,4314.46,20,0.029,12,1.025,Alto (700-849),R$ 2.501 - R$ 5.000,Alerta (D16-D60),0,C,0.03,129.43
+CLI-001197,Organico,Cartão de Crédito,785,3972.88,3720.49,3177.96,0,0.029,46,0.936,Alto (700-849),R$ 2.501 - R$ 5.000,Em Dia (D0),0,AA,0.0,0.0
+CLI-001198,Parcerias & Afiliados,Cartão de Crédito,462,4649.2,5246.24,4560.47,0,0.079,17,1.128,Baixo (<550),R$ 2.501 - R$ 5.000,Em Dia (D0),0,B,0.01,45.6
+CLI-001199,Trafego Pago,Cartão de Crédito,847,4599.4,3969.64,2035.62,115,0.029,37,0.863,Alto (700-849),R$ 2.501 - R$ 5.000,Inadimplente (D90+),1,F,0.5,1017.81
+CLI-001200,Parcerias & Afiliados,Cartão de Crédito,796,9540.75,10828.63,6651.21,180,0.029,11,1.135,Alto (700-849),R$ 5.001 - R$ 10.000,Inadimplente (D90+),1,G,0.7,4655.85

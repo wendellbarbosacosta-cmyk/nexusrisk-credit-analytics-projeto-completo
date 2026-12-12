@@ -3,75 +3,44 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
 # Virtual environments
 venv/
 .venv/
 ENV/
 env/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints
-
-# Environment variables / secrets
-.env
-.env.*
-*.pem
-*.key
-
-# Test / coverage / type-check caches
+# Testing & Coverage
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .coverage
 htmlcov/
 
-# Dados: arquivos de dados brutos, pesados ou potencialmente sensíveis (LGPD)
-data/
-dados/
-raw/
-*.parquet
-*.feather
-*.pkl
-*.pickle
-*.xlsx
-*.xls
-*.sqlite
-*.sqlite3
-*.db
-*.zip
-*.7z
-*.gz
-
-# CSVs (inclui o dataset sintético gerado pelo pipeline, reproduzível via script)
-*.csv
-
-# Saídas geradas pelo pipeline (gráficos são reproduzíveis via script)
-graficos/
-
-# IDEs e sistema operacional
+# IDEs and Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables, credentials & raw dumps
+.env
+.env.*
+*.env.local
+*.pem
+*.key
+secrets.json
+credentials.json
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*_temp.csv
+*_raw_dump.csv
+
+# Operating System temporary files
 .DS_Store
 Thumbs.db
-desktop.ini
+*.log
