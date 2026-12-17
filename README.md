@@ -118,12 +118,11 @@ python pipeline_credit_risk.py
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Wendell Barbosa Costa**  
-*Tech Lead & Especialista em Análise de Dados, Risco & Inteligência de Negócio*  
-* Perfil GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
-
+Data Analyst  
+GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
 ---
 
 ## 📅 Auditoria e Certificação Técnica
